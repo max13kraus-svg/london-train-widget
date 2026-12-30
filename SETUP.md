@@ -32,7 +32,7 @@ If they say yes, download it from nodejs.org into a temporary folder, check it a
 
 Tell them this, in your own words and about this length:
 
-> This makes a widget for your iPhone Home Screen. It shows the next three trains from your station, in the direction you travel, like a station board: the time, a live countdown, and whether a train is delayed or cancelled (on the Elizabeth line and Overground).
+> This makes a widget for your iPhone Home Screen. It shows the next trains from your station, in the direction you travel, like a station board: the time, a live countdown, and whether a train is delayed or cancelled (on the Elizabeth line and Overground).
 >
 > To use it, glance at it when you're getting ready and tap the refresh arrow just before you leave. Your iPhone only fetches new times by itself every 15 to 60 minutes, so the tap matters.
 >
@@ -55,14 +55,14 @@ Ask which station they travel from. Then look it up in [stations.csv](stations.c
 
 `direction_words` holds the two directions, separated by a semicolon, with where the trains end on a normal day. A station at the end of a line has one. Offer them with a few destinations so that they are easy to recognise. For example: "Eastbound (towards Stratford) or westbound (towards Stanmore)?"
 
-Then set `DIRECTION`, a list of words. A train is shown if its platform or its destination has any of them.
+Then set `direction`, a list of words. A train is shown if its platform or its destination has any of them.
 
 - **If the line splits after their station:** ask where they usually get off, or whether any train will do. For one branch, list only the destinations that pass their stop, with no platform or "Eastbound". From Farringdon to Canary Wharf that is `["Abbey Wood"]`, because the Stratford and Shenfield trains don't go there.
 - **Tube:** otherwise one word, such as `["Eastbound"]`.
 - **DLR and Overground:** the destinations on their side of the station, such as `["Clapham Junction", "Richmond"]`. Never use a platform number here, because TfL often leaves it out.
 - **Elizabeth line:** the platform if the row has one, plus the destinations on that side, such as `["Platform B", "Paddington", "Heathrow", "Reading", "Maidenhead"]`.
 - **A word with a "?"**, such as "Eastbound?", hasn't been confirmed. Check it against the live platforms in step 7.
-- **A Tube station where their train turns round**, such as Brixton, Stratford on the Jubilee line or Heathrow Terminal 4 on the Piccadilly line. Their row has only one direction, but check with the live trains in step 7 that nearly all of them are listed as ending here. Then set `LINE_ENDS_HERE` to `true` and `DIRECTION` to `[]`. The board then shows when each train comes in before it goes back out, so tell them that. Leave it `false` everywhere else, or trains that stop short there would show up as ones they can catch.
+- **A Tube station where their train turns round**, such as Brixton, Stratford on the Jubilee line or Heathrow Terminal 4 on the Piccadilly line. Their row has only one direction, but check with the live trains in step 7 that nearly all of them are listed as ending here. Then set `lineEndsHere` to `true` and `direction` to `[]`. The board then shows when each train comes in before it goes back out, so tell them that. Leave it `false` everywhere else, or trains that stop short there would show up as ones they can catch.
 - **Hainault:** TfL lists almost every train as ending there, even those that carry on, so the widget can't show it reliably. Say so, and offer Fairlop or Grange Hill, the next stations.
 
 Some trains stop short of the end of the line. Those still match a direction word such as "Eastbound". If you filter by destination, add the short ones that pass their stop when you see them in step 7.
@@ -108,20 +108,17 @@ Tell them that they can add to the widget, and that it's fine to say no. Give tw
 
 Ask only what you need for the extra they choose. How to build the common ones:
 
-- **Walking time.** Ask how many minutes it takes from their door to the platform. For trains that are running, count down to the leaving time minus the walk, and leave out the ones they can no longer reach. Do the same in every size, on the Lock Screen and in `redrawTimes`. Keep the train's own time in the row and make the wording clear, such as "leave in", so that nobody mistakes it for the train's countdown. Cancelled and delayed trains keep their normal time and go when it has passed.
-- **The trip back.** Ask for the other station, line and direction, and whether it should switch with a button or by the time of day. For the time of day, ask when it switches and when it goes back to the first trip, such as 2 pm and 4 am. Use London time.
-  - Give each trip its own settings, web address and saved trains, because one can be a Tube line and the other the Elizabeth line. Load both every time, so that switching is instant.
-  - Choose the trip from `ctx.now`, and change the title, line name and every size with it.
-  - Put the switch times into `redrawTimes` with the trains, still 5 minutes apart. A switch can then come up to 5 minutes late, so tell them.
+- **Walking time.** Ask how many minutes it takes from their door to the platform. For trains that are running, count down to the leaving time minus the walk, and leave out the ones they can no longer reach. Do the same in every size and in `redrawTimes`. Keep the train's own time in the row and make the wording clear, such as "leave in", so that nobody mistakes it for the train's countdown. Cancelled and delayed trains keep their normal time and go when it has passed.
+- **The trip back.** This is built in. Ask for the other station, line and direction, as in steps 3 and 4, and what the title should say. If the other end is an area such as "Central London", ask which station they come home from. Then write the second trip into `TRIP_BACK`, in the same form as `TRIP`. That adds a swap button in the top right corner, and each tap swaps the trip and fetches new times. There is nothing else to build. To show how it looks, use [images/swap.png](images/swap.png).
+  - If they want it to change by itself at a set time of day instead, that isn't built in. Choose the trip from `ctx.now` in London time, put the switch times into `redrawTimes`, and tell them that it can change up to 5 minutes late.
   - If they also want walking time, ask how long the walk is at the other end.
-  - In the small size a tap anywhere refreshes the widget. With a button to swap trips, give small two separate buttons in the top right corner in place of that: swap and refresh. Refresh must stay in every size.
 - **Trains that stop short.** Sometimes a train that normally runs to Shenfield ends at Stratford instead. Ask where they get off, and work out which destinations go that far.
-  - Make sure `DIRECTION` also keeps the short trains, or they would vanish instead of showing a warning.
-  - `train.to` holds where the train ends now. If that is before their stop, put it at the end of the row, such as "ends Stratford", in the `late` colour. "was 12:50" uses the same space, so the warning takes its place.
+  - Make sure `direction` also keeps the short trains, or they would vanish instead of showing a warning.
+  - `train.to` holds where the train ends now. If that is before their stop, put it at the end of the row in medium, such as "ends Stratford", in the `late` colour. "was 12:50" uses the same space, so the warning takes its place. In small and large, put it with the reasons at the bottom.
   - TfL only gives the current destination, not the original one. So the widget can say where a train ends, but not that it was changed.
 - **Anything else** is fine if a widget can do it. It can't send notifications, make sounds or follow their location all the time. iOS fetches new times every 15 to 60 minutes and redraws at least 5 minutes apart. If something isn't possible, say so and suggest the nearest thing that is.
 
-Keep the three rows readable: the medium size has no spare line. Never ask for or store a password or an API key. If an extra needs another website, tell them which one before you add it.
+Keep the rows readable: the medium size has no spare line. Keep refresh in the bottom right corner in every size. Never ask for or store a password or an API key. If an extra needs another website, tell them which one before you add it.
 
 ## Step 7: Check it with live trains, then confirm
 
@@ -130,7 +127,9 @@ Fetch the live trains for their choices. No key is needed. If this chat can't re
 - Elizabeth line and Overground: `https://api.tfl.gov.uk/StopPoint/STATION_ID/ArrivalDepartures?lineIds=LINE_ID`
 - Tube and DLR: `https://api.tfl.gov.uk/Line/LINE_ID/Arrivals/STATION_ID`
 
-Make sure that `DIRECTION` keeps the trains they want and none going the other way. If nothing matches, check the station, the line and the spelling against the platforms and destinations in the reply. If trains are listed but none of them go where they need, say so and keep the filter. Never add a whole platform or direction just to get a match, because it would show trains that don't go to their stop. If TfL lists no trains at all (at night, or during a closure), tell them, and carry on if they are happy to.
+Make sure that `direction` keeps the trains they want and none going the other way. If nothing matches, check the station, the line and the spelling against the platforms and destinations in the reply. If trains are listed but none of them go where they need, say so and keep the filter. Never add a whole platform or direction just to get a match, because it would show trains that don't go to their stop. If TfL lists no trains at all (at night, or during a closure), tell them, and carry on if they are happy to.
+
+For the trip back, check the second trip in the same way.
 
 Then sum up in one or two lines, with any extras and the next train as proof, and wait for a yes:
 
@@ -140,9 +139,9 @@ Then sum up in one or two lines, with any extras and the next train as proof, an
 
 1. Load the iPhone widget builder skill and make **one new widget**.
 2. Copy [widget/widget.js](widget/widget.js), [widget/widget.json](widget/widget.json) and [widget/look.json](widget/look.json) into its folder. The design is finished, so use them in place of a design of your own, and add no settings.
-3. In `widget.js`, change the `EDIT THIS PART` block: `FROM`, `TO`, `STATION`, `LINE`, `DIRECTION`, `LINE_ENDS_HERE` and `THEME`. Leave the rest alone, apart from their own theme and any extras from step 6.
+3. In `widget.js`, change the `EDIT THIS PART` block: `TRIP` (`from`, `to`, `station`, `line`, `direction` and `lineEndsHere`), `TRIP_BACK` if they want the trip back, and `THEME`. Leave the rest alone, apart from their own theme and any extras from step 6.
 4. In `widget.json`, change only `name`, to the station and "Trains", such as "Bank Trains".
-5. For the checker's sample replies, use the live reply from step 7. With an extra, also try the cases it changes, such as a train they can't reach in time.
+5. For the checker's sample replies, use the live replies from step 7, and the reply of `https://api.tfl.gov.uk/Line/LINE_ID/Status` for each line. If no trains are listed right now, copy the form of a real entry and make up three trains for the checker only. With an extra, also try the cases it changes, such as a train they can't reach in time.
 6. Run the skill's checker. Beyond that, change code only if it refuses to go on, and then as little as you can. Notes that start with `design(` can stay.
 7. Save it as a new private widget in the person's own account.
 
@@ -162,7 +161,7 @@ Say only this, with the widget's real name and link in it. It takes the place of
 
 If you made it on a computer, add before step 1: "You need the Claude app on your iPhone, signed in to the same account."
 
-If they ask which size, show [images/sizes.png](images/sizes.png) and suggest medium.
+If they ask which size, show [images/sizes.png](images/sizes.png) and suggest medium. There is no Lock Screen version.
 
 If they get stuck, help with one step at a time:
 
