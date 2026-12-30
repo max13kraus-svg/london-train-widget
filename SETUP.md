@@ -108,9 +108,9 @@ Each one has to be easy to read on the background: a contrast of at least 4.5 to
 
 As soon as they have picked a theme or described their own colours, show them what their widget will look like in all three sizes, with their own station and colours.
 
-Fill in [images/preview.svg](images/preview.svg) and change nothing else in it. Replace every `FROM_NAME`, `TO_NAME`, `LINE_NAME` (such as "Elizabeth line") and `TRAIN_DESTINATION` (where their trains end, such as "Paddington"), then every `BACKGROUND_COLOUR`, `TITLE_COLOUR`, `TEXT_COLOUR` and `COUNTDOWN_COLOUR` with the colours of their theme. For White, use the light ones. For the Tube and DLR, also change "On time" to a platform, such as "Platform 1", as the widget does. If a name is too long for its box, make its font size smaller until it fits.
+Fill in [images/preview-small.svg](images/preview-small.svg), [images/preview-medium.svg](images/preview-medium.svg) and [images/preview-large.svg](images/preview-large.svg), and change nothing else in them. Replace every `FROM_NAME`, `TO_NAME`, `LINE_NAME` (such as "Elizabeth line") and `TRAIN_DESTINATION` (where their trains end, such as "Paddington"), then every `BACKGROUND_COLOUR`, `TITLE_COLOUR`, `TEXT_COLOUR` and `COUNTDOWN_COLOUR` with the colours of their theme. For White, use the light ones. For the Tube and DLR, also change "On time" to a platform, such as "Platform 1", as the widget does. If a name is too long for its box, make its font size smaller until it fits.
 
-Show it as a picture in the chat, with whichever tool you have for that (one that draws SVG or HTML in the chat, or one that sends a file). If you have none, show [images/themes.png](images/themes.png) again and name their theme, or describe their own colours in words.
+Show them as three separate pictures, one after another: small, medium, then large. Don't join them into one picture, and add no background, frame or labels around them, so that only the widget shows. Put each one straight in the chat, with whichever tool you have for that (one that draws SVG or HTML in the chat, or one that sends a file). If you have none, show [images/themes.png](images/themes.png) again and name their theme, or describe their own colours in words.
 
 Send the preview and the question about extras in the same message:
 
@@ -118,8 +118,8 @@ Send the preview and the question about extras in the same message:
 >
 > **Want to add anything?** For example, I can:
 >
-> - take off your walk to the station, so the countdown says when to leave home
-> - add a button that swaps to your trip home
+> - account for your walk to the station, so the countdown says when to leave home
+> - add a button to switch to your trip back home
 > - warn you when a train stops short of your station
 >
 > If not, just say no.
@@ -157,7 +157,7 @@ Then sum up, with the next train as proof, and wait for a yes:
 >
 > - **Trip:** King's Cross → Brixton, on the Victoria line
 > - **Colours:** Station board
-> - **Extras:** your 6 minute walk taken off
+> - **Extras:** your 6 minute walk accounted for
 >
 > I've checked the live times, and your next train is due at **12:26**.
 >
