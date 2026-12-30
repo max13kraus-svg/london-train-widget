@@ -53,7 +53,8 @@ Then set `DIRECTION`, a list of words. A train is shown if its platform or its d
 - **DLR and Overground:** the destinations on their side of the station, such as `["Clapham Junction", "Richmond"]`. Never use a platform number here, because TfL often leaves it out.
 - **Elizabeth line:** the platform if the row has one, plus the destinations on that side, such as `["Platform B", "Paddington", "Heathrow", "Reading", "Maidenhead"]`.
 - **A word with a "?"**, such as "Eastbound?", hasn't been confirmed. Check it against the live platforms in step 7.
-- **A Tube station where the line ends**, such as Brixton (its row has only one direction): set `LINE_ENDS_HERE` to `true` and `DIRECTION` to `[]`. The board then shows when each train comes in before it goes back out, so tell them that. Leave it `false` everywhere else, or trains that stop short there would show up as ones they can catch.
+- **A Tube station where their train turns round**, such as Brixton, Stratford on the Jubilee line or Heathrow Terminal 4 on the Piccadilly line. Their row has only one direction, but check with the live trains in step 7 that nearly all of them are listed as ending here. Then set `LINE_ENDS_HERE` to `true` and `DIRECTION` to `[]`. The board then shows when each train comes in before it goes back out, so tell them that. Leave it `false` everywhere else, or trains that stop short there would show up as ones they can catch.
+- **Hainault:** TfL lists almost every train as ending there, even those that carry on, so the widget can't show it reliably. Say so, and offer Fairlop or Grange Hill, the next stations.
 
 Some trains stop short of the end of the line. Those still match a direction word such as "Eastbound". If you filter by destination, add the short ones that pass their stop when you see them in step 7.
 

@@ -54,22 +54,23 @@ const matches = train => DIRECTION.length === 0 ||
 // TfL gives the reason as a sentence. These are the common ones in a few words, the first match wins.
 const REASONS = [
   [/crew|driver|staff/i, "staff problem"], [/signal|track circuit/i, "signal fault"], [/\bpoints\b/i, "points fault"], [/overhead|\bpower\b|electric/i, "power problem"],
-  [/flood|snow|\bice\b|\bicy\b|\bwinds?\b|weather|\bheat\b|temperature|\bleaves\b|\btrees?\b/i, "weather"], [/engineering|track|\brails?\b/i, "track problem"],
+  [/flood|snow|\bice\b|\bicy\b|\bwinds?\b|weather|\bheat\b|temperature|\bleaves\b|\btrees?\b/i, "weather"],
   [/incident|trespass|hit by|\bperson\b|casualty|\bill\b|police|emergency|ambulance|security/i, "incident on the line"],
+  [/engineering|track|\brails?\b/i, "track problem"],
   [/fault|broken|failure|repair|defect/i, "train fault"], [/\b(late|delay(s|ed)?|congestion|earlier)\b/i, "earlier delays"],
 ];
 const reasonOf = cause => (typeof cause === "string" && cause ? REASONS.find(([words]) => words.test(cause.replace(/^.*because of /i, "")))?.[1] ?? "other problem" : "no info");
 
+const text = value => (typeof value === "string" ? value : "");
 const readTrain = x => {
-  const planned = Date.parse(x.scheduledTimeOfDeparture);
-  const expected = Date.parse(HAS_LEAVING_TIMES ? x.estimatedTimeOfDeparture : x.expectedArrival);
-  const status = x.departureStatus ?? "";
-  const text = value => (typeof value === "string" ? value : "");
+  const planned = Date.parse(text(x.scheduledTimeOfDeparture));
+  const expected = Date.parse(text(HAS_LEAVING_TIMES ? x.estimatedTimeOfDeparture : x.expectedArrival));
+  const status = text(x.departureStatus);
   return {
     platform: text(x.platformName),
     to: (text(x.destinationName) || "Check front of train").replace(/ \(.*\)/, "").replace(/ (Rail|Underground|DLR) Station$/, ""),
     endsHere: x.destinationNaptanId === STATION,
-    id: x.vehicleId ? x.lineId + " " + x.vehicleId : null,
+    id: text(x.vehicleId) && text(x.lineId) + " " + text(x.vehicleId),
     time: expected || planned,          // neither one: the train ends here too
     planned: planned || null,
     minutesLate: Math.max(0, Math.round((expected - planned) / MIN)) || 0,
@@ -79,6 +80,12 @@ const readTrain = x => {
     reason: reasonOf(x.cause),
   };
 };
+
+// TfL can list a train once for each platform that it may use. DLR trains have no number, so for those
+// it is the same train if it goes to the same place from another platform within 2 seconds.
+const sameTrain = (a, b) => (a.id || b.id
+  ? a.id === b.id && Math.abs(a.time - b.time) < 10 * MIN
+  : !HAS_LEAVING_TIMES && a.to === b.to && a.platform !== b.platform && Math.abs(a.time - b.time) <= 2000);
 
 const upcoming = ctx => ctx.state.trains.filter(x => x.time > ctx.now);
 const running = ctx => upcoming(ctx).filter(x => !x.problem);
@@ -199,12 +206,11 @@ widget = {
     const list = await reply.json();
     if (!Array.isArray(list)) throw new Error("TfL sent no list of trains");
     const now = Date.now();
-    ctx.state.loadedAt = now;
-    ctx.state.trains = list.filter(x => x && typeof x === "object").map(readTrain)
+    const trains = list.filter(x => x && typeof x === "object").map(readTrain)
       .filter(x => x.time > now && (LINE_ENDS_HERE || !x.endsHere) && matches(x))   // at a line's end, trains that end there go back out
       .sort((a, b) => a.time - b.time)
-      // TfL can list a train once for each platform that it may use. Keep the first.
-      .filter((x, i, all) => !x.id || !all.slice(0, i).some(y => y.id === x.id && x.time - y.time < 10 * MIN));
+      .reduce((kept, x) => (kept.some(y => sameTrain(x, y)) ? kept : [...kept, x]), []);
+    Object.assign(ctx.state, { trains, loadedAt: now });
   },
 
   timeline: ctx => redrawTimes(ctx).filter(at => at > ctx.now).map(at => ({ at, state: {} })),
