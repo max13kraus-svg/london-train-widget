@@ -16,7 +16,7 @@ Open this repo and follow the instructions: https://github.com/max13kraus-svg/lo
 
 (Claude: the instructions are in [SETUP.md](SETUP.md). Read that file and follow it.)
 
-Claude explains the widget, asks for your station, direction and colours, then builds it. You can describe your own colours if you don't like the themes, and ask for extras, such as taking off your walk to the station or showing the trip home in the same widget. At the end it tells you how to add it to your Home Screen, which takes about four taps.
+Claude explains the widget, asks for your station, direction and colours, then builds it. You can describe your own colours if you don't like the themes, and ask for extras, such as taking off your walk to the station, showing the trip home in the same widget, or warning you when a train ends before your stop. At the end it tells you how to add it to your Home Screen, which takes about four taps.
 
 You need an iPhone on iOS 26.4 or later, the newest Claude app and a paid Claude plan (Pro, Max or Ultra). If Claude Code says that it can't make widgets, paste the same line into a new chat in the Claude app on your iPhone.
 

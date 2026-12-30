@@ -94,7 +94,7 @@ Each one has to be easy to read on the background: a contrast of at least 4.5 to
 
 Tell them that they can add to the widget, and that it's fine to say no. Give two examples:
 
-> Want to add anything? For example, I can take off your walk to the station, so the countdown says when to leave home. Or the same widget can show the trip back as well. If not, just say no.
+> Want to add anything? For example, I can take off your walk to the station, so the countdown says when to leave home. Or the same widget can show the trip back as well, or warn you when a train stops short of your station. If not, just say no.
 
 Ask only what you need for the extra they choose. How to build the common ones:
 
@@ -104,6 +104,10 @@ Ask only what you need for the extra they choose. How to build the common ones:
   - Choose the trip from `ctx.now`, and change the title, line name and every size with it.
   - Put the switch times into `redrawTimes` with the trains, still 5 minutes apart. A switch can then come up to 5 minutes late, so tell them.
   - If they also want walking time, ask how long the walk is at the other end.
+- **Trains that stop short.** Sometimes a train that normally runs to Shenfield ends at Stratford instead. Ask where they get off, and work out which destinations go that far.
+  - Make sure `DIRECTION` also keeps the short trains, or they would vanish instead of showing a warning.
+  - `train.to` holds where the train ends now. If that is before their stop, put it at the end of the row, such as "ends Stratford", in the `late` colour. "was 12:50" uses the same space, so the warning takes its place.
+  - TfL only gives the current destination, not the original one. So the widget can say where a train ends, but not that it was changed.
 - **Anything else** is fine if a widget can do it. It can't send notifications, make sounds or follow their location all the time. iOS fetches new times every 15 to 60 minutes and redraws at least 5 minutes apart. If something isn't possible, say so and suggest the nearest thing that is.
 
 Keep the three rows readable: the medium size has no spare line. Never ask for or store a password or an API key. If an extra needs another website, tell them which one before you add it.
