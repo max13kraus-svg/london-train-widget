@@ -113,11 +113,12 @@ const redrawTimes = ctx => {
 // ---------- Drawing ----------
 
 const WIDE = { maxWidth: "infinity" };
+const ALL = { maxWidth: "infinity", maxHeight: "infinity" };
 const LEFT = { maxWidth: "infinity", frameAlign: "leading" };
 const label = (words, size, options = {}) => Text(words, { font: size, weight: "semibold", color: COLOURS.text, lineLimit: 1, ...options });
 
-const clock = (ms, ctx) => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", hour12: ctx.units?.hours === 12, timeZone: "Europe/London" })
-  .format(ms).replace(/\s?[ap]\.?m\.?/i, "");
+// Always 24 hour, as on a station board, whatever the iPhone is set to.
+const clock = ms => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: "Europe/London" }).format(ms);
 
 const refreshButton = () => Button({ action: "refresh" },
   Icon("arrow-clockwise", { label: "Refresh", font: 17, color: faint(0.72), width: 32, height: 32, frameAlign: "trailing" }));
@@ -156,11 +157,11 @@ const countdown = (train, inWords, options) => Text(
 // A late train shows its new time and countdown, and what the time was.
 const boardRow = (train, i, ctx, inWords) => {
   const late = !train.problem && train.planned && train.time > train.planned &&
-    (train.minutesLate >= 30 || clock(train.time, ctx) !== clock(train.planned, ctx));
-  const extra = train.problem === "Cancelled" ? train.reason : train.problem ? "no new time" : late ? "was " + clock(train.planned, ctx) : null;
+    (train.minutesLate >= 30 || clock(train.time) !== clock(train.planned));
+  const extra = train.problem === "Cancelled" ? train.reason : train.problem ? "no new time" : late ? "was " + clock(train.planned) : null;
   return HStack({ height: 27, spacing: 9, ...WIDE },
     label(String(i + 1), 17, { width: 12, frameAlign: "leading", color: COLOURS.title }),
-    label(clock(train.time, ctx), 17, { width: 54, frameAlign: "leading", weight: "bold", monospacedDigit: true }),
+    label(clock(train.time), 17, { width: 54, frameAlign: "leading", weight: "bold", monospacedDigit: true }),
     train.problem
       ? label(train.problem, 17, { fixedSize: true, weight: "bold", color: train.problem === "Delayed" ? COLOURS.late : COLOURS.text })
       : countdown(train, inWords, { font: 17, accentable: i === 0, ...LEFT }),
@@ -177,11 +178,27 @@ const board = ctx => {
     Spacer({ minLength: 0 }));
 };
 
-// The small size has room for one train.
-const oneTrain = (train, ctx) => VStack({ align: "leading", spacing: 0, height: 90, ...WIDE },
-  label("Next", 15, { ...LEFT, height: 22, weight: "regular" }),
-  train ? countdown(train, wordsAreSafe(ctx, [train]), { font: 20, minScale: 0.7, tracking: -0.4, accentable: true, ...LEFT, height: 46 }) : label("No train", 20, { ...LEFT, height: 46, weight: "bold" }),
-  label(train ? LEAVES_AT + " " + clock(train.time, ctx) : "none listed", 15, { ...LEFT, height: 22, monospacedDigit: true }));
+// The small size: the same three trains, with only the time and the countdown. A tap anywhere refreshes it.
+const smallRow = (train, ctx) => HStack({ height: 25, spacing: 8, ...WIDE },
+  label(clock(train.time), 15, { width: 46, frameAlign: "leading", weight: "bold", monospacedDigit: true }),
+  train.problem
+    ? label(train.problem, 13, { ...LEFT, color: train.problem === "Delayed" ? COLOURS.late : COLOURS.text })
+    : countdown(train, false, { font: 15, ...LEFT }));
+
+const smallBoard = ctx => {
+  const trains = firstThree(ctx);
+  return Button({ action: "refresh", style: "plain", ...ALL }, VStack({ align: "leading", spacing: 0, ...ALL },
+    HStack({ height: 19, spacing: 4, ...WIDE },
+      label(FROM, 15, { ...LEFT, color: COLOURS.title, minScale: 0.7 }),
+      Icon("arrow-clockwise", { label: "Refresh", font: 15, color: faint(0.72) })),
+    label("to " + TO, 13, { ...LEFT, height: 17, weight: "regular" }),
+    Spacer({ minLength: 0 }),
+    VStack({ align: "leading", spacing: 0, height: 79, ...WIDE },
+      trains.length
+        ? trains.flatMap((x, i) => [i ? Rectangle({ fill: faint(0.16), height: 1, ...WIDE }) : null, smallRow(x, ctx)])
+        : label("No trains listed", 13, { ...LEFT, height: 25 }),
+      Spacer({ minLength: 0 }))));
+};
 
 const laterTrains = (ctx, room, titleGap = 0) => {
   const shown = firstThree(ctx), trains = upcoming(ctx).filter(x => !shown.includes(x)).slice(0, 30);
@@ -190,7 +207,7 @@ const laterTrains = (ctx, room, titleGap = 0) => {
   return List({ id: "later", spacing: 0 },
     Header({ height: 32, padding: { trailing: titleGap } }, label("Later trains", 15, LEFT)),
     trains.map(x => HStack({ spacing: 12, height: rowHeight, ...WIDE },
-      label(clock(x.time, ctx), 15, { width: 50, frameAlign: "leading", monospacedDigit: true }),
+      label(clock(x.time), 15, { width: 50, frameAlign: "leading", monospacedDigit: true }),
       label(x.to, 15, { ...LEFT, weight: "regular" }),
       label(x.problem ?? (x.minutesLate ? lateText(x) : HAS_LEAVING_TIMES ? "On time" : x.platform.replace(/.* - /, "")), 15, { fixedSize: true, color: x.problem || x.minutesLate ? COLOURS.late : COLOURS.title }))));
 };
@@ -216,23 +233,20 @@ widget = {
   timeline: ctx => redrawTimes(ctx).filter(at => at > ctx.now).map(at => ({ at, state: {} })),
 
   actions: { async refresh(ctx) { await widget.load(ctx); } },
-  leftOut: { small: ["refresh"] },
 
   render(ctx) {
     const root = { containerBackground: { linear: [COLOURS.background, COLOURS.background] }, tint: COLOURS.countdown, color: COLOURS.text, align: "leading", spacing: 0, maxWidth: "infinity", maxHeight: "infinity", padding: 4 };
     const gap = Spacer({ minLength: 0 });
-    if (ctx.family === "small") return VStack(root,
-      label(FROM, 15, { ...LEFT, color: COLOURS.title, minScale: 0.7 }), gap,
-      oneTrain(running(ctx)[0], ctx));
+    if (ctx.family === "small") return VStack(root, smallBoard(ctx));
     if (ctx.family === "medium") return VStack({ ...root, padding: { horizontal: 4, bottom: 4 } }, title(), gap, board(ctx));
     return VStack({ ...root, padding: { horizontal: 4, bottom: 4 } }, title(), Spacer({ minLength: 8, maxHeight: 8 }), board(ctx), Spacer({ minLength: 8, maxHeight: 8 }), laterTrains(ctx, ctx.height - 174));
   },
   extraWide: ctx => widget.render(ctx),
 
   lockScreen: {
-    circular: ctx => { const x = running(ctx)[0]; return VStack({ spacing: 2 }, Icon("train", { font: 17, style: "fill", label: "Next train" }), Text(x ? clock(x.time, ctx) : "None", { font: 15, weight: "semibold", lineLimit: 1, minScale: 0.6 })); },
+    circular: ctx => { const x = running(ctx)[0]; return VStack({ spacing: 2 }, Icon("train", { font: 17, style: "fill", label: "Next train" }), Text(x ? clock(x.time) : "None", { font: 15, weight: "semibold", lineLimit: 1, minScale: 0.6 })); },
     rectangular: ctx => VStack({ align: "leading", spacing: 0, ...LEFT }, Text(FROM, { font: 15, weight: "semibold", lineLimit: 1 }),
-      [0, 1].map(i => running(ctx)[i]).map(x => Text(x ? LEAVES_AT + " " + clock(x.time, ctx) : "No train", { font: 15, lineLimit: 1, monospacedDigit: true, ...LEFT }))),
-    inline: ctx => { const x = running(ctx)[0]; return Text(x ? LEAVES_AT + " " + clock(x.time, ctx) : "No trains soon", { lineLimit: 1 }); },
+      [0, 1].map(i => running(ctx)[i]).map(x => Text(x ? LEAVES_AT + " " + clock(x.time) : "No train", { font: 15, lineLimit: 1, monospacedDigit: true, ...LEFT }))),
+    inline: ctx => { const x = running(ctx)[0]; return Text(x ? LEAVES_AT + " " + clock(x.time) : "No trains soon", { lineLimit: 1 }); },
   },
 };

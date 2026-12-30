@@ -7,7 +7,8 @@ The person has asked you to open this repo and follow these instructions. They w
 - Go through the steps in order. Ask one question at a time and wait for the answer.
 - Skip any question they have already answered. If they said "Bank, Central line, eastbound", go straight to the theme.
 - Use short, plain sentences. They may never have coded, so don't show code, station IDs or file names unless they ask.
-- Work quietly: look things up without describing each lookup.
+- Work quietly: look things up without describing each lookup. Never mention the checker, tests, code, files or saving, unless something goes wrong and they have to decide.
+- Aim for about 5 minutes in all. If they want no extras, there are only three questions.
 - Change only what this guide tells you to. Ask before doing anything else on their computer or account.
 
 ## Step 1: Check that you can build it
@@ -17,7 +18,9 @@ Before you write anything, check that this chat has both:
 - the iPhone widget builder skill (its name contains `iphone-widget-builder`)
 - a tool that makes an artifact from a type, or whatever that skill asks for in its place
 
-If either is missing, say so in one or two sentences and stop. Tell them to update the Claude app on their iPhone, start a new chat there and paste the same message.
+If either is missing, say so in one or two sentences and stop. Tell them to update the Claude app on their iPhone, start a new normal chat there (not in the Code tab) and paste the same message.
+
+Then get the files of this repo exactly as they are: clone it, or download each file from `https://raw.githubusercontent.com/max13kraus-svg/london-train-widget/main/`. Copy `widget.js` as a file and never retype it from memory or a summary.
 
 Also check whether Node.js is there (`node --version`). The skill's checker needs it, and many computers don't have it. If it's missing, don't stop. Mention it in step 2, in plain words, and ask right away:
 
@@ -111,6 +114,7 @@ Ask only what you need for the extra they choose. How to build the common ones:
   - Choose the trip from `ctx.now`, and change the title, line name and every size with it.
   - Put the switch times into `redrawTimes` with the trains, still 5 minutes apart. A switch can then come up to 5 minutes late, so tell them.
   - If they also want walking time, ask how long the walk is at the other end.
+  - In the small size a tap anywhere refreshes the widget. With a button to swap trips, give small two separate buttons in the top right corner in place of that: swap and refresh. Refresh must stay in every size.
 - **Trains that stop short.** Sometimes a train that normally runs to Shenfield ends at Stratford instead. Ask where they get off, and work out which destinations go that far.
   - Make sure `DIRECTION` also keeps the short trains, or they would vanish instead of showing a warning.
   - `train.to` holds where the train ends now. If that is before their stop, put it at the end of the row, such as "ends Stratford", in the `late` colour. "was 12:50" uses the same space, so the warning takes its place.
@@ -121,7 +125,7 @@ Keep the three rows readable: the medium size has no spare line. Never ask for o
 
 ## Step 7: Check it with live trains, then confirm
 
-Fetch the live trains for their choices. No key is needed.
+Fetch the live trains for their choices. No key is needed. If this chat can't reach the address with one tool, try its web fetch tool. If neither works, say that you couldn't check the live trains, and carry on with the station list.
 
 - Elizabeth line and Overground: `https://api.tfl.gov.uk/StopPoint/STATION_ID/ArrivalDepartures?lineIds=LINE_ID`
 - Tube and DLR: `https://api.tfl.gov.uk/Line/LINE_ID/Arrivals/STATION_ID`
@@ -144,19 +148,32 @@ Then sum up in one or two lines, with any extras and the next train as proof, an
 
 ## Step 9: Put it on their phone
 
-You can't place a widget for them, so give them these steps along with the link to the widget:
+Say only this, with the widget's real name and link in it. It takes the place of any longer list that the skill gives you. Don't add how you made it, what you tested or how it works.
 
-1. Open this chat, or the widget's link, in the Claude app on your iPhone. Tap **Review** or **Allow** if it shows. The widget only contacts api.tfl.gov.uk, for the train times.
-2. Touch and hold your Home Screen, then tap **Edit > Add Widget > Claude**.
-3. Swipe to **Widgets**, choose the medium (wide) size and tap **Add Widget**.
-4. If it says **Choose**, tap it and pick the new widget. If it shows a different one, touch and hold it, tap **Edit Widget** and pick the new one.
+> **Your widget is ready!** On your iPhone:
+>
+> 1. Open this link and tap **Allow**: LINK
+> 2. Go to your Home Screen. Touch and hold an empty spot, then tap **Edit** and **Add Widget**.
+> 3. Search for **Claude**, then swipe to **Widgets**.
+> 4. Pick the size you like and tap **Add Widget**.
+> 5. If it says **Choose**, tap it and pick **Bank Trains**.
+>
+> Tell me when it's there, or send me a screenshot if you get stuck.
 
-Ask them to tell you when it's there, and help if it isn't.
+If you made it on a computer, add before step 1: "You need the Claude app on your iPhone, signed in to the same account."
+
+If they ask which size, show [images/sizes.png](images/sizes.png) and suggest medium.
+
+If they get stuck, help with one step at a time:
+
+- **No "Widgets" under Claude:** update the Claude app, open it once and try again. It needs iOS 26.4 or later.
+- **It shows a different widget:** touch and hold it, tap **Edit Widget** and pick the new one.
+- **It's empty or asks for permission:** open the link again and tap **Allow** or **Review**.
 
 ## Step 10: Finish
 
-Once it works, tell them:
+Once it's on their Home Screen, say only this:
 
-- Tap the refresh arrow just before leaving.
-- For the Elizabeth line and Overground, the time is when the train leaves. For the Tube and DLR, it's when the train reaches the platform, and those lines don't show "Delayed" or "Cancelled".
-- They can come back at any time to change the station, direction or colours, or to add an extra.
+> Done! Tap the refresh arrow just before you leave, so the times are up to date. If you ever want a different station, colour or anything else, just ask me here.
+
+For a Tube or DLR station, add: "The time is when the train reaches your platform."
