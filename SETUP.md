@@ -30,13 +30,17 @@ If they say yes, download it from nodejs.org into a temporary folder, check it a
 
 ## Step 2: Say what it is
 
-Tell them this, in your own words and about this length:
+Say this, as it is, with the bullet points:
 
-> This makes a widget for your iPhone Home Screen. It shows the next trains from your station, in the direction you travel, like a station board: the time, a live countdown, and whether a train is delayed or cancelled (on the Elizabeth line and Overground).
+> I'll make you an iPhone widget that shows the next trains from your station.
 >
-> To use it, glance at it when you're getting ready and tap the refresh arrow just before you leave. Your iPhone only fetches new times by itself every 15 to 60 minutes, so the tap matters.
+> - **What it shows:** when each train goes, a live countdown, and delays or cancellations if TfL lists them
+> - **How to use it:** tap the refresh arrow just before you leave, so the times are up to date
+> - **What you need:** iOS 26.4 or later, the newest Claude app and a paid Claude plan
 >
-> You need an iPhone on iOS 26.4 or later, the newest Claude app and a paid Claude plan. I'll ask for your station, your direction and a colour theme, and you can add extras if you like, such as your walk to the station or the trip home.
+> I'll ask a few quick questions, then build it.
+
+If they ask why the tap matters: the iPhone only fetches new times by itself every 15 to 60 minutes.
 
 Then ask the first question in the same message: the one about Node.js if it's missing, otherwise their station.
 
