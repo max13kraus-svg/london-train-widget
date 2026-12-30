@@ -1,18 +1,67 @@
-<svg viewBox="0 0 684 324" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">
-  <title>Preview of the widget</title>
+<svg viewBox="0 0 1048 1172" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">
+  <title>Preview of the widget in small, medium and large</title>
+  <g>
+  <rect width="324" height="324" rx="44" fill="BACKGROUND_COLOUR"/>
+  <text x="40" y="70" font-size="30" font-weight="600" fill="TITLE_COLOUR">FROM_NAME</text>
+  <text x="40" y="103" font-size="26" fill="TEXT_COLOUR">to TO_NAME</text>
+  <text x="40" y="153" font-size="24" font-weight="600" fill="TITLE_COLOUR">1st</text>
+  <text x="90" y="153" font-size="30" font-weight="700" fill="TEXT_COLOUR">18:20</text>
+  <text x="182" y="153" font-size="30" font-weight="700" fill="COUNTDOWN_COLOUR">5:29</text>
+  <line x1="40" y1="171" x2="284" y2="171" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="208" font-size="24" font-weight="600" fill="TITLE_COLOUR">2nd</text>
+  <text x="90" y="208" font-size="30" font-weight="700" fill="TEXT_COLOUR">18:28</text>
+  <text x="182" y="208" font-size="30" font-weight="700" fill="COUNTDOWN_COLOUR">12:59</text>
+  <text x="40" y="279" font-size="24" fill="TITLE_COLOUR">Good service</text>
+  <g transform="translate(250 250) scale(1.33)" fill="none" stroke="TEXT_COLOUR" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7L20 8.5"/><path d="M20 3.5v5h-5"/></g>
+  <text x="40" y="368" font-size="30" font-weight="600" fill="#878787">Small</text>
+  </g>
+  <g transform="translate(364 0)">
   <rect width="684" height="324" rx="44" fill="BACKGROUND_COLOUR"/>
   <text x="40" y="71" font-size="34" font-weight="600" fill="TITLE_COLOUR">FROM_NAME → TO_NAME</text>
   <text x="40" y="105" font-size="26" fill="TEXT_COLOUR">LINE_NAME</text>
-  <text x="40" y="156" font-size="28" font-weight="600" fill="TITLE_COLOUR">1st</text>
-  <text x="103" y="156" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:20</text>
-  <text x="225" y="156" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">5 min, 29 sec</text>
-  <line x1="40" y1="172" x2="644" y2="172" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
-  <text x="40" y="212" font-size="28" font-weight="600" fill="TITLE_COLOUR">2nd</text>
-  <text x="103" y="212" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:28</text>
-  <text x="225" y="212" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">12 min, 59 sec</text>
-  <line x1="40" y1="228" x2="644" y2="228" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
-  <text x="40" y="269" font-size="28" font-weight="600" fill="TITLE_COLOUR">3rd</text>
-  <text x="103" y="269" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:35</text>
-  <text x="225" y="269" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">20 min, 29 sec</text>
+  <text x="40" y="156.0" font-size="28" font-weight="600" fill="TITLE_COLOUR">1st</text>
+  <text x="103" y="156.0" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:20</text>
+  <text x="225" y="156.0" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">5 min, 29 sec</text>
+  <line x1="40" y1="172.5" x2="644" y2="172.5" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="212.5" font-size="28" font-weight="600" fill="TITLE_COLOUR">2nd</text>
+  <text x="103" y="212.5" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:28</text>
+  <text x="225" y="212.5" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">12 min, 59 sec</text>
+  <line x1="40" y1="229.0" x2="644" y2="229.0" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="269.0" font-size="28" font-weight="600" fill="TITLE_COLOUR">3rd</text>
+  <text x="103" y="269.0" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:35</text>
+  <text x="225" y="269.0" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">20 min, 29 sec</text>
   <g transform="translate(608 248) scale(1.5)" fill="none" stroke="TEXT_COLOUR" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7L20 8.5"/><path d="M20 3.5v5h-5"/></g>
+  <text x="40" y="368" font-size="30" font-weight="600" fill="#878787">Medium</text>
+  </g>
+  <g transform="translate(0 400)">
+  <rect width="684" height="716" rx="44" fill="BACKGROUND_COLOUR"/>
+  <text x="40" y="71" font-size="34" font-weight="600" fill="TITLE_COLOUR">FROM_NAME → TO_NAME</text>
+  <text x="40" y="105" font-size="26" fill="TEXT_COLOUR">LINE_NAME</text>
+  <text x="40" y="160.0" font-size="28" font-weight="600" fill="TITLE_COLOUR">1st</text>
+  <text x="103" y="160.0" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:20</text>
+  <text x="225" y="160.0" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">5 min, 29 sec</text>
+  <line x1="40" y1="176.5" x2="644" y2="176.5" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="216.5" font-size="28" font-weight="600" fill="TITLE_COLOUR">2nd</text>
+  <text x="103" y="216.5" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:28</text>
+  <text x="225" y="216.5" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">12 min, 59 sec</text>
+  <line x1="40" y1="233.0" x2="644" y2="233.0" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="273.0" font-size="28" font-weight="600" fill="TITLE_COLOUR">3rd</text>
+  <text x="103" y="273.0" font-size="34" font-weight="700" fill="TEXT_COLOUR">18:35</text>
+  <text x="225" y="273.0" font-size="34" font-weight="700" fill="COUNTDOWN_COLOUR">20 min, 29 sec</text>
+  <text x="40" y="339" font-size="28" font-weight="600" fill="TITLE_COLOUR">Later trains</text>
+  <line x1="40" y1="351" x2="644" y2="351" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="390" font-size="28" font-weight="600" fill="TITLE_COLOUR">4th</text>
+  <text x="103" y="390" font-size="30" font-weight="600" fill="TEXT_COLOUR">18:43</text>
+  <text x="225" y="390" font-size="30" fill="TEXT_COLOUR">TRAIN_DESTINATION</text>
+  <text x="644" y="390" font-size="28" font-weight="600" fill="TITLE_COLOUR" text-anchor="end">On time</text>
+  <line x1="40" y1="407" x2="644" y2="407" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="446" font-size="28" font-weight="600" fill="TITLE_COLOUR">5th</text>
+  <text x="103" y="446" font-size="30" font-weight="600" fill="TEXT_COLOUR">18:50</text>
+  <text x="225" y="446" font-size="30" fill="TEXT_COLOUR">TRAIN_DESTINATION</text>
+  <text x="644" y="446" font-size="28" font-weight="600" fill="TITLE_COLOUR" text-anchor="end">On time</text>
+  <line x1="40" y1="481" x2="644" y2="481" stroke="TEXT_COLOUR" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="40" y="528" font-size="28" fill="TEXT_COLOUR">LINE_NAME: good service</text>
+  <g transform="translate(608 640) scale(1.5)" fill="none" stroke="TEXT_COLOUR" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7L20 8.5"/><path d="M20 3.5v5h-5"/></g>
+  <text x="40" y="756" font-size="30" font-weight="600" fill="#878787">Large</text>
+  </g>
 </svg>

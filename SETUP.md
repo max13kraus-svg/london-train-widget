@@ -106,15 +106,15 @@ Each one has to be easy to read on the background: a contrast of at least 4.5 to
 
 ## Step 6: Show a preview, then offer extras
 
-As soon as they have picked a theme or described their own colours, show them what their widget will look like, with their own station and colours.
+As soon as they have picked a theme or described their own colours, show them what their widget will look like in all three sizes, with their own station and colours.
 
-Fill in [images/preview.svg](images/preview.svg) and change nothing else in it. Replace `FROM_NAME`, `TO_NAME` and `LINE_NAME` (such as "Elizabeth line"), then `BACKGROUND_COLOUR`, `TITLE_COLOUR`, `TEXT_COLOUR` and `COUNTDOWN_COLOUR` with the colours of their theme. For White, use the light ones. If the title is longer than 32 characters, make its font size smaller until it fits.
+Fill in [images/preview.svg](images/preview.svg) and change nothing else in it. Replace every `FROM_NAME`, `TO_NAME`, `LINE_NAME` (such as "Elizabeth line") and `TRAIN_DESTINATION` (where their trains end, such as "Paddington"), then every `BACKGROUND_COLOUR`, `TITLE_COLOUR`, `TEXT_COLOUR` and `COUNTDOWN_COLOUR` with the colours of their theme. For White, use the light ones. For the Tube and DLR, also change "On time" to a platform, such as "Platform 1", as the widget does. If a name is too long for its box, make its font size smaller until it fits.
 
 Show it as a picture in the chat, with whichever tool you have for that (one that draws SVG or HTML in the chat, or one that sends a file). If you have none, show [images/themes.png](images/themes.png) again and name their theme, or describe their own colours in words.
 
 Send the preview and the question about extras in the same message:
 
-> Here's how your widget will look! The times are just examples. If you'd like to change a colour, just say.
+> Here's how your widget will look in small, medium and large! The times are just examples. If you'd like to change a colour, just say.
 >
 > **Want to add anything?** For example, I can:
 >
