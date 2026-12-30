@@ -19,6 +19,12 @@ Before you write anything, check that this chat has both:
 
 If either is missing, say so in one or two sentences and stop. Tell them to update the Claude app on their iPhone, start a new chat there and paste the same message.
 
+Also check whether Node.js is there (`node --version`). The skill's checker needs it, and many computers don't have it. If it's missing, don't stop. Mention it in step 2, in plain words, and ask right away:
+
+> One small thing: to test your widget I need a free tool called Node.js, which your computer doesn't have. I can download a temporary copy from its official site, nodejs.org (about 55 MB). It won't be installed or change any settings. Is that OK?
+
+If they say yes, download it from nodejs.org into a temporary folder, check it against the published checksum, and use it only for the checker. You can do this while they answer the other questions. If they say no, tell them to paste the same message into a new chat in the Claude app on their iPhone instead.
+
 ## Step 2: Say what it is
 
 Tell them this, in your own words and about this length:
@@ -29,7 +35,7 @@ Tell them this, in your own words and about this length:
 >
 > You need an iPhone on iOS 26.4 or later, the newest Claude app and a paid Claude plan. I'll ask for your station, your direction and a colour theme, and you can add extras if you like, such as your walk to the station or the trip home.
 
-Then ask the first question in the same message.
+Then ask the first question in the same message: the one about Node.js if it's missing, otherwise their station.
 
 ## Step 3: Which station?
 
