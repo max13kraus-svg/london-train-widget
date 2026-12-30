@@ -1,590 +1,590 @@
 station,line_id,station_id,direction_words
-Abbey Road,dlr,940GZZDLABR,"Stratford International, Woolwich Arsenal"
-Abbey Wood,elizabeth,910GABWDXR,Paddington
-Acton Central,mildmay,910GACTNCTL,"Richmond, Stratford"
-Acton Main Line,elizabeth,910GACTONML,None seen when this list was made
-Acton Town,district,940GZZLUACT,Westbound (Ealing Broadway); Eastbound (Upminster)
-Acton Town,piccadilly,940GZZLUACT,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
+Abbey Road,dlr,940GZZDLABR,Stratford International; Woolwich Arsenal
+Abbey Wood,elizabeth,910GABWDXR,"Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading"
+Acton Central,mildmay,910GACTNCTL,Stratford; Richmond
+Acton Main Line,elizabeth,910GACTONML,"Abbey Wood, Paddington, Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Reading"
+Acton Town,district,940GZZLUACT,"Westbound (Ealing Broadway); Eastbound (Edgware Road, Upminster)"
+Acton Town,piccadilly,940GZZLUACT,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
 Aldgate,circle,940GZZLUALD,Westbound (Hammersmith); Eastbound (Edgware Road)
-Aldgate,metropolitan,940GZZLUALD,None seen when this list was made
-Aldgate East,district,940GZZLUADE,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
+Aldgate,metropolitan,940GZZLUALD,"Westbound? (Amersham, Chesham, Uxbridge, Watford)"
+Aldgate East,district,940GZZLUADE,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Aldgate East,hammersmith-city,940GZZLUADE,Westbound (Hammersmith); Eastbound (Barking)
-All Saints,dlr,940GZZDLALL,"Canary Wharf, Stratford"
-Alperton,piccadilly,940GZZLUALP,Westbound (Rayners Lane); Eastbound (Cockfosters)
-Amersham,metropolitan,940GZZLUAMS,None seen when this list was made
-Anerley,windrush,910GANERLEY,"Highbury & Islington, West Croydon"
-Angel,northern,940GZZLUAGL,"Southbound (Morden); Northbound (Edgware, High Barnet)"
+All Saints,dlr,940GZZDLALL,Stratford; Canary Wharf
+Alperton,piccadilly,940GZZLUALP,Westbound (Uxbridge); Eastbound (Cockfosters)
+Amersham,metropolitan,940GZZLUAMS,Southbound? (Aldgate)
+Anerley,windrush,910GANERLEY,Highbury & Islington; West Croydon
+Angel,northern,940GZZLUAGL,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Archway,northern,940GZZLUACY,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet, Mill Hill East)"
-Arnos Grove,piccadilly,940GZZLUASG,"Westbound (Heathrow Terminal 5, Rayners Lane); Eastbound (Cockfosters, Heathrow Terminal 4)"
-Arsenal,piccadilly,940GZZLUASL,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Baker Street,bakerloo,940GZZLUBST,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park)"
-Baker Street,circle,940GZZLUBST,Eastbound (Edgware Road)
+Arnos Grove,piccadilly,940GZZLUASG,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Arsenal,piccadilly,940GZZLUASL,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Baker Street,bakerloo,940GZZLUBST,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Baker Street,circle,940GZZLUBST,Westbound (Hammersmith); Eastbound (Edgware Road)
 Baker Street,hammersmith-city,940GZZLUBST,Westbound (Hammersmith); Eastbound (Barking)
-Baker Street,jubilee,940GZZLUBST,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
-Baker Street,metropolitan,940GZZLUBST,"Southbound (Aldgate); Northbound (Chesham, Uxbridge)"
+Baker Street,jubilee,940GZZLUBST,Northbound (Stanmore); Southbound (Stratford)
+Baker Street,metropolitan,940GZZLUBST,"Northbound (Amersham, Chesham, Uxbridge, Watford); Southbound (Aldgate)"
 Balham,northern,940GZZLUBLM,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Bank,central,940GZZLUBNK,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Debden, Epping, Hainault, Loughton)"
+Bank,central,940GZZLUBNK,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
 Bank,dlr,940GZZDLBNK,"Lewisham, Woolwich Arsenal"
 Bank,northern,940GZZLUBNK,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Bank,waterloo-city,940GZZLUBNK,None seen when this list was made
-Barbican,circle,940GZZLUBBN,Eastbound (Edgware Road)
+Bank,waterloo-city,940GZZLUBNK,Waterloo
+Barbican,circle,940GZZLUBBN,Westbound (Hammersmith); Eastbound (Edgware Road)
 Barbican,hammersmith-city,940GZZLUBBN,Westbound (Hammersmith); Eastbound (Barking)
-Barbican,metropolitan,940GZZLUBBN,Eastbound (Aldgate)
-Barking,district,940GZZLUBKG,Westbound (Richmond); Eastbound (Upminster)
+Barbican,metropolitan,940GZZLUBBN,"Westbound (Amersham, Chesham, Uxbridge, Watford); Eastbound (Aldgate)"
+Barking,district,940GZZLUBKG,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Barking,hammersmith-city,940GZZLUBKG,Westbound (Hammersmith)
-Barking,suffragette,910GBARKING,"Barking Riverside, Gospel Oak"
+Barking,suffragette,910GBARKING,Gospel Oak; Barking Riverside
 Barking Riverside,suffragette,910GBARKRIV,Gospel Oak
-Barkingside,central,940GZZLUBKE,Outer rail (Ealing Broadway); Inner rail (Hainault)
-Barons Court,district,940GZZLUBSC,Westbound (Ealing Broadway); Eastbound (Upminster)
-Barons Court,piccadilly,940GZZLUBSC,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Battersea Power Station,northern,940GZZBPSUST,Northbound (High Barnet)
-Bayswater,circle,940GZZLUBWT,Outer rail (Edgware Road)
-Bayswater,district,940GZZLUBWT,None seen when this list was made
+Barkingside,central,940GZZLUBKE,"Outer rail (Ealing Broadway, West Ruislip); Inner rail (Hainault)"
+Barons Court,district,940GZZLUBSC,"Westbound (Ealing Broadway, Richmond); Eastbound (Edgware Road, Upminster)"
+Barons Court,piccadilly,940GZZLUBSC,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Battersea Power Station,northern,940GZZBPSUST,"Northbound (Edgware, High Barnet)"
+Bayswater,circle,940GZZLUBWT,Inner rail (Hammersmith); Outer rail (Edgware Road)
+Bayswater,district,940GZZLUBWT,"Westbound? (Ealing Broadway, Kensington (Olympia), Richmond, Wimbledon); Outer rail? (Edgware Road)"
 Beckton,dlr,940GZZDLBEC,Tower Gateway
-Beckton Park,dlr,940GZZDLBPK,"Beckton, Tower Gateway"
-Becontree,district,940GZZLUBEC,Westbound (Richmond); Eastbound (Upminster)
-Belsize Park,northern,940GZZLUBZP,"Southbound (Kennington, Morden); Northbound (Edgware)"
-Bermondsey,jubilee,940GZZLUBMY,"Westbound (Stanmore, Wembley Park); Eastbound (Stratford)"
-Bethnal Green,central,940GZZLUBLG,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Debden, Epping, Hainault, Loughton)"
-Bethnal Green,weaver,910GBTHNLGR,"Cheshunt, Chingford, Enfield Town, London Liverpool Street"
-Blackfriars,circle,940GZZLUBKF,Westbound (Edgware Road); Eastbound (Hammersmith)
-Blackfriars,district,940GZZLUBKF,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Tower Hill, Upminster)"
-Blackhorse Road,suffragette,910GBLCHSRD,"Barking Riverside, Gospel Oak"
-Blackhorse Road,victoria,940GZZLUBLR,Northbound (Walthamstow Central)
-Blackwall,dlr,940GZZDLBLA,"Bank, Beckton, Tower Gateway, Woolwich Arsenal"
-Bond Street,central,940GZZLUBND,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Epping, Hainault, Loughton)"
-Bond Street,elizabeth,910GBONDST,"Platform B (Paddington); Platform A (Abbey Wood, Stratford)"
-Bond Street,jubilee,940GZZLUBND,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
+Beckton Park,dlr,940GZZDLBPK,Tower Gateway; Beckton
+Becontree,district,940GZZLUBEC,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Belsize Park,northern,940GZZLUBZP,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Bermondsey,jubilee,940GZZLUBMY,Westbound (Stanmore); Eastbound (Stratford)
+Bethnal Green,central,940GZZLUBLG,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Bethnal Green,weaver,910GBTHNLGR,"Liverpool Street; Cheshunt, Chingford, Enfield Town"
+Blackfriars,circle,940GZZLUBKF,Eastbound (Hammersmith); Westbound (Edgware Road)
+Blackfriars,district,940GZZLUBKF,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Blackhorse Road,suffragette,910GBLCHSRD,Gospel Oak; Barking Riverside
+Blackhorse Road,victoria,940GZZLUBLR,Southbound (Brixton); Northbound (Walthamstow Central)
+Blackwall,dlr,940GZZDLBLA,"Bank, Tower Gateway; Beckton, Woolwich Arsenal"
+Bond Street,central,940GZZLUBND,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Bond Street,elizabeth,910GBONDST,"Platform A (Abbey Wood, Shenfield, Stratford); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
+Bond Street,jubilee,940GZZLUBND,Northbound (Stanmore); Southbound (Stratford)
 Borough,northern,940GZZLUBOR,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Boston Manor,piccadilly,940GZZLUBOS,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
-Bounds Green,piccadilly,940GZZLUBDS,"Westbound (Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Bow Church,dlr,940GZZDLBOW,"Canary Wharf, Stratford"
-Bow Road,district,940GZZLUBWR,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
+Bounds Green,piccadilly,940GZZLUBDS,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Bow Church,dlr,940GZZDLBOW,Stratford; Canary Wharf
+Bow Road,district,940GZZLUBWR,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Bow Road,hammersmith-city,940GZZLUBWR,Westbound (Hammersmith); Eastbound (Barking)
-Brent Cross,northern,940GZZLUBTX,"Southbound (Kennington, Morden); Northbound (Edgware)"
-Brentwood,elizabeth,910GBRTWOOD,"Romford, Shenfield"
+Brent Cross,northern,940GZZLUBTX,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Brentwood,elizabeth,910GBRTWOOD,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street, Romford"
 Brixton,victoria,940GZZLUBXN,Northbound (Walthamstow Central)
-Brockley,windrush,910GBROCKLY,"Crystal Palace, Highbury & Islington, West Croydon"
-Bromley-by-Bow,district,940GZZLUBBB,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
+Brockley,windrush,910GBROCKLY,"Highbury & Islington; Crystal Palace, West Croydon"
+Bromley-by-Bow,district,940GZZLUBBB,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Bromley-by-Bow,hammersmith-city,940GZZLUBBB,Westbound (Hammersmith); Eastbound (Barking)
-Brondesbury,mildmay,910GBRBY,"Clapham Junction, Richmond, Stratford"
-Brondesbury Park,mildmay,910GBRBYPK,"Clapham Junction, Richmond, Stratford"
-Bruce Grove,weaver,910GBRUCGRV,"Cheshunt, Enfield Town, London Liverpool Street"
-Buckhurst Hill,central,940GZZLUBKH,"Westbound (West Ruislip); Eastbound (Epping, Loughton)"
-Burnham,elizabeth,910GBNHAM,None seen when this list was made
-Burnt Oak,northern,940GZZLUBTK,Northbound (Edgware)
-Bush Hill Park,weaver,910GBHILLPK,"Enfield Town, London Liverpool Street"
-Bushey,lioness,910GBUSHYDC,"London Euston, Watford Junction"
-Caledonian Road,piccadilly,940GZZLUCAR,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Caledonian Road & Barnsbury,mildmay,910GCLDNNRB,"Clapham Junction, Richmond, Stratford"
-Cambridge Heath,weaver,910GCAMHTH,"Cheshunt, Enfield Town, London Liverpool Street"
-Camden Road,mildmay,910GCMDNRD,"Clapham Junction, Richmond, Stratford"
-Camden Town,northern,940GZZLUCTN,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Canada Water,jubilee,940GZZLUCWR,"Westbound (Stanmore, Wembley Park); Eastbound (Stratford)"
-Canada Water,windrush,910GCNDAW,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Canary Wharf,dlr,940GZZDLCAN,"Bank, Lewisham, Stratford"
-Canary Wharf,elizabeth,910GCANWHRF,Platform B (Paddington); Platform A (Abbey Wood)
-Canary Wharf,jubilee,940GZZLUCYF,"Westbound (Stanmore, Wembley Park); Eastbound (Stratford)"
-Canning Town,dlr,940GZZDLCGT,"Bank, Beckton, Stratford International, Tower Gateway, Woolwich Arsenal"
-Canning Town,jubilee,940GZZLUCGT,"Westbound (Stanmore, Wembley Park); Eastbound (Stratford)"
-Cannon Street,circle,940GZZLUCST,Westbound (Edgware Road); Eastbound (Hammersmith)
-Cannon Street,district,940GZZLUCST,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Tower Hill, Upminster)"
-Canonbury,mildmay,910GCNNB,"Clapham Junction, Richmond, Stratford"
-Canonbury,windrush,910GCNNB,"Crystal Palace, Highbury & Islington, West Croydon"
-Canons Park,jubilee,940GZZLUCPK,Southbound (Stratford); Northbound (Stanmore)
-Carpenders Park,lioness,910GCRPNDPK,"London Euston, Watford Junction"
-Chadwell Heath,elizabeth,910GCHDWLHT,None seen when this list was made
-Chalfont & Latimer,metropolitan,940GZZLUCAL,"Northbound (Amersham, Chesham)"
-Chalk Farm,northern,940GZZLUCFM,"Southbound (Kennington, Morden); Northbound (Edgware)"
-Chancery Lane,central,940GZZLUCHL,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Debden, Epping, Hainault, Loughton)"
-Charing Cross,bakerloo,940GZZLUCHX,Southbound (Elephant & Castle); Northbound (Queen's Park)
-Charing Cross,northern,940GZZLUCHX,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (High Barnet, Mill Hill East)"
-Chesham,metropolitan,940GZZLUCSM,None seen when this list was made
-Cheshunt,weaver,910GCHESHNT,London Liverpool Street
-Chigwell,central,940GZZLUCWL,Outer rail (Hainault)
-Chingford,weaver,910GCHINGFD,London Liverpool Street
-Chiswick Park,district,940GZZLUCWP,Westbound (Ealing Broadway); Eastbound (Upminster)
-Chorleywood,metropolitan,940GZZLUCYD,"Northbound (Amersham, Chesham)"
+Brondesbury,mildmay,910GBRBY,"Stratford; Clapham Junction, Richmond"
+Brondesbury Park,mildmay,910GBRBYPK,"Stratford; Clapham Junction, Richmond"
+Bruce Grove,weaver,910GBRUCGRV,"Liverpool Street; Cheshunt, Enfield Town"
+Buckhurst Hill,central,940GZZLUBKH,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping)"
+Burnham,elizabeth,910GBNHAM,"Abbey Wood, Paddington; Reading"
+Burnt Oak,northern,940GZZLUBTK,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Bush Hill Park,weaver,910GBHILLPK,Liverpool Street; Enfield Town
+Bushey,lioness,910GBUSHYDC,Euston; Watford Junction
+Caledonian Road,piccadilly,940GZZLUCAR,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Caledonian Road & Barnsbury,mildmay,910GCLDNNRB,"Stratford; Clapham Junction, Richmond"
+Cambridge Heath,weaver,910GCAMHTH,"Liverpool Street; Cheshunt, Chingford, Enfield Town"
+Camden Road,mildmay,910GCMDNRD,"Stratford; Clapham Junction, Richmond"
+Camden Town,northern,940GZZLUCTN,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Canada Water,jubilee,940GZZLUCWR,Westbound (Stanmore); Eastbound (Stratford)
+Canada Water,windrush,910GCNDAW,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Canary Wharf,dlr,940GZZDLCAN,"Bank, Stratford; Lewisham"
+Canary Wharf,elizabeth,910GCANWHRF,"Platform A (Abbey Wood); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
+Canary Wharf,jubilee,940GZZLUCYF,Westbound (Stanmore); Eastbound (Stratford)
+Canning Town,dlr,940GZZDLCGT,"Bank, Stratford International, Tower Gateway; Beckton, Woolwich Arsenal"
+Canning Town,jubilee,940GZZLUCGT,Westbound (Stanmore); Eastbound (Stratford)
+Cannon Street,circle,940GZZLUCST,Eastbound (Hammersmith); Westbound (Edgware Road)
+Cannon Street,district,940GZZLUCST,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Canonbury,mildmay,910GCNNB,"Stratford; Clapham Junction, Richmond"
+Canonbury,windrush,910GCNNB,"Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Canons Park,jubilee,940GZZLUCPK,Northbound (Stanmore); Southbound (Stratford)
+Carpenders Park,lioness,910GCRPNDPK,Euston; Watford Junction
+Chadwell Heath,elizabeth,910GCHDWLHT,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
+Chalfont & Latimer,metropolitan,940GZZLUCAL,"Northbound (Amersham, Chesham); Southbound (Aldgate)"
+Chalk Farm,northern,940GZZLUCFM,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Chancery Lane,central,940GZZLUCHL,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Charing Cross,bakerloo,940GZZLUCHX,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Charing Cross,northern,940GZZLUCHX,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Chesham,metropolitan,940GZZLUCSM,Southbound? (Aldgate)
+Cheshunt,weaver,910GCHESHNT,Liverpool Street
+Chigwell,central,940GZZLUCWL,Inner rail (West Ruislip); Outer rail (Hainault)
+Chingford,weaver,910GCHINGFD,Liverpool Street
+Chiswick Park,district,940GZZLUCWP,"Westbound (Ealing Broadway); Eastbound (Edgware Road, Upminster)"
+Chorleywood,metropolitan,940GZZLUCYD,"Northbound (Amersham, Chesham); Southbound (Aldgate)"
 Clapham Common,northern,940GZZLUCPC,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Clapham High Street,windrush,910GCLPHHS,"Clapham Junction, Dalston Junction"
+Clapham High Street,windrush,910GCLPHHS,"Dalston Junction, Highbury & Islington; Clapham Junction"
 Clapham Junction,mildmay,910GCLPHMJ1,Stratford
-Clapham Junction,mildmay,910GCLPHMJC,"Clapham Junction, Stratford"
-Clapham Junction,windrush,910GCLPHMJ1,Dalston Junction
+Clapham Junction,windrush,910GCLPHMJ1,"Dalston Junction, Highbury & Islington"
 Clapham North,northern,940GZZLUCPN,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Clapham South,northern,940GZZLUCPS,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Clapton,weaver,910GCLAPTON,"Chingford, London Liverpool Street"
-Cockfosters,piccadilly,940GZZLUCKS,Westbound (Heathrow Terminal 4)
-Colindale,northern,940GZZLUCND,Southbound (Kennington); Northbound (Edgware)
-Colliers Wood,northern,940GZZLUCSD,"Southbound (Morden); Northbound (Edgware, Mill Hill East)"
-Covent Garden,piccadilly,940GZZLUCGN,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Crossharbour,dlr,940GZZDLCLA,"Bank, Lewisham"
-Crouch Hill,suffragette,910GCROUCHH,"Barking Riverside, Gospel Oak"
-Croxley,metropolitan,940GZZLUCXY,Northbound (Watford)
+Clapton,weaver,910GCLAPTON,Liverpool Street; Chingford
+Cockfosters,piccadilly,940GZZLUCKS,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge)"
+Colindale,northern,940GZZLUCND,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Colliers Wood,northern,940GZZLUCSD,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Covent Garden,piccadilly,940GZZLUCGN,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Crossharbour,dlr,940GZZDLCLA,"Bank, Stratford; Lewisham"
+Crouch Hill,suffragette,910GCROUCHH,Gospel Oak; Barking Riverside
+Croxley,metropolitan,940GZZLUCXY,Northbound (Watford); Southbound (Aldgate)
 Crystal Palace,windrush,910GCRYSTLP,Highbury & Islington
-Custom House,dlr,940GZZDLCUS,"Beckton, Tower Gateway"
-Custom House,elizabeth,910GCUSTMHS,"Platform B (Paddington); Platform A (Abbey Wood, Paddington)"
-Cutty Sark,dlr,940GZZDLCUT,"Bank, Lewisham"
-Cyprus,dlr,940GZZDLCYP,"Beckton, Tower Gateway"
-Dagenham East,district,940GZZLUDGE,Westbound (Richmond); Eastbound (Upminster)
-Dagenham Heathway,district,940GZZLUDGY,Westbound (Richmond); Eastbound (Upminster)
-Dalston Junction,windrush,910GDALS,"Clapham Junction, Crystal Palace, Highbury & Islington, New Cross ELL, West Croydon"
-Dalston Kingsland,mildmay,910GDALSKLD,"Clapham Junction, Richmond, Stratford"
-Debden,central,940GZZLUDBN,Westbound (West Ruislip); Eastbound (Epping)
-Denmark Hill,windrush,910GDENMRKH,"Clapham Junction, Dalston Junction"
-Deptford Bridge,dlr,940GZZDLDEP,"Bank, Lewisham"
-Devons Road,dlr,940GZZDLDEV,"Canary Wharf, Stratford"
-Dollis Hill,jubilee,940GZZLUDOH,"Southbound (Stratford); Northbound (Stanmore, Wembley Park)"
-Ealing Broadway,central,940GZZLUEBY,Eastbound (Hainault)
-Ealing Broadway,district,940GZZLUEBY,Eastbound (Upminster)
-Ealing Broadway,elizabeth,910GEALINGB,None seen when this list was made
-Ealing Common,district,940GZZLUECM,Westbound (Ealing Broadway); Eastbound (Upminster)
-Ealing Common,piccadilly,940GZZLUECM,Westbound (Rayners Lane); Eastbound (Cockfosters)
-Earl's Court,district,940GZZLUECT,"Westbound (Ealing Broadway, Wimbledon)"
-Earl's Court,piccadilly,940GZZLUECT,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-East Acton,central,940GZZLUEAN,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Epping, Hainault, Loughton)"
+Custom House,dlr,940GZZDLCUS,Tower Gateway; Beckton
+Custom House,elizabeth,910GCUSTMHS,"Platform A (Abbey Wood); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
+Cutty Sark,dlr,940GZZDLCUT,"Bank, Stratford; Lewisham"
+Cyprus,dlr,940GZZDLCYP,Tower Gateway; Beckton
+Dagenham East,district,940GZZLUDGE,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Dagenham Heathway,district,940GZZLUDGY,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Dalston Junction,windrush,910GDALS,"Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Dalston Kingsland,mildmay,910GDALSKLD,"Stratford; Clapham Junction, Richmond"
+Debden,central,940GZZLUDBN,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping)"
+Denmark Hill,windrush,910GDENMRKH,"Dalston Junction, Highbury & Islington; Clapham Junction"
+Deptford Bridge,dlr,940GZZDLDEP,"Bank, Stratford; Lewisham"
+Devons Road,dlr,940GZZDLDEV,Stratford; Canary Wharf
+Dollis Hill,jubilee,940GZZLUDOH,Northbound (Stanmore); Southbound (Stratford)
+Ealing Broadway,central,940GZZLUEBY,"Eastbound (Epping, Hainault)"
+Ealing Broadway,district,940GZZLUEBY,"Eastbound (Edgware Road, Upminster)"
+Ealing Broadway,elizabeth,910GEALINGB,"Abbey Wood, Paddington, Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Reading"
+Ealing Common,district,940GZZLUECM,"Westbound (Ealing Broadway); Eastbound (Edgware Road, Upminster)"
+Ealing Common,piccadilly,940GZZLUECM,Westbound (Uxbridge); Eastbound (Cockfosters)
+Earl's Court,district,940GZZLUECT,"Westbound (Ealing Broadway, Kensington (Olympia), Richmond, Wimbledon); Eastbound (Edgware Road, Upminster)"
+Earl's Court,piccadilly,940GZZLUECT,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+East Acton,central,940GZZLUEAN,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
 East Finchley,northern,940GZZLUEFY,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet, Mill Hill East)"
-East Ham,district,940GZZLUEHM,"Westbound (Ealing Broadway, Richmond); Eastbound (Barking, Upminster)"
+East Ham,district,940GZZLUEHM,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 East Ham,hammersmith-city,940GZZLUEHM,Westbound (Hammersmith); Eastbound (Barking)
-East India,dlr,940GZZDLEIN,"Bank, Beckton, Tower Gateway, Woolwich Arsenal"
-East Putney,district,940GZZLUEPY,Westbound (Wimbledon)
-Eastcote,metropolitan,940GZZLUEAE,Westbound (Uxbridge)
-Eastcote,piccadilly,940GZZLUEAE,None seen when this list was made
-Edgware,northern,940GZZLUEGW,"Southbound (Kennington, Morden)"
-Edgware Road,bakerloo,940GZZLUERB,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park, Stonebridge Park)"
-Edgware Road (Circle Line),circle,940GZZLUERC,None seen when this list was made
-Edgware Road (Circle Line),district,940GZZLUERC,None seen when this list was made
-Edgware Road (Circle Line),hammersmith-city,940GZZLUERC,Westbound (Hammersmith); Eastbound (Barking); Hammersmith
-Edmonton Green,weaver,910GEDMNGRN,"Cheshunt, Enfield Town, London Liverpool Street"
-Elephant & Castle,bakerloo,940GZZLUEAC,Northbound (Stonebridge Park)
+East India,dlr,940GZZDLEIN,"Bank, Tower Gateway; Beckton, Woolwich Arsenal"
+East Putney,district,940GZZLUEPY,"Westbound (Wimbledon); Eastbound (Edgware Road, Upminster)"
+Eastcote,metropolitan,940GZZLUEAE,Westbound (Uxbridge); Eastbound (Aldgate)
+Eastcote,piccadilly,940GZZLUEAE,Westbound? (Uxbridge); Eastbound? (Cockfosters)
+Edgware,northern,940GZZLUEGW,"Southbound (Battersea Power Station, Morden)"
+Edgware Road (Bakerloo),bakerloo,940GZZLUERB,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+"Edgware Road (Circle, District and Hammersmith & City)",circle,940GZZLUERC,Westbound? (Hammersmith)
+"Edgware Road (Circle, District and Hammersmith & City)",district,940GZZLUERC,"Westbound? (Ealing Broadway, Kensington (Olympia), Richmond, Wimbledon)"
+"Edgware Road (Circle, District and Hammersmith & City)",hammersmith-city,940GZZLUERC,Westbound (Hammersmith); Eastbound (Barking)
+Edmonton Green,weaver,910GEDMNGRN,"Liverpool Street; Cheshunt, Enfield Town"
+Elephant & Castle,bakerloo,940GZZLUEAC,Northbound (Harrow & Wealdstone)
 Elephant & Castle,northern,940GZZLUEAC,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Elm Park,district,940GZZLUEPK,Westbound (Richmond); Eastbound (Upminster)
-Elverson Road,dlr,940GZZDLELV,"Bank, Lewisham"
-Embankment,bakerloo,940GZZLUEMB,Southbound (Elephant & Castle); Northbound (Queen's Park)
-Embankment,circle,940GZZLUEMB,Westbound (Edgware Road); Eastbound (Hammersmith)
-Embankment,district,940GZZLUEMB,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
-Embankment,northern,940GZZLUEMB,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (High Barnet, Mill Hill East)"
-Emerson Park,liberty,910GEMRSPKH,"Romford, Upminster"
-Enfield Town,weaver,910GENFLDTN,London Liverpool Street
-Epping,central,940GZZLUEPG,None seen when this list was made
-Euston,northern,940GZZLUEUS,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Elm Park,district,940GZZLUEPK,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Elverson Road,dlr,940GZZDLELV,"Bank, Stratford; Lewisham"
+Embankment,bakerloo,940GZZLUEMB,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Embankment,circle,940GZZLUEMB,Eastbound (Hammersmith); Westbound (Edgware Road)
+Embankment,district,940GZZLUEMB,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Embankment,northern,940GZZLUEMB,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Emerson Park,liberty,910GEMRSPKH,Romford; Upminster
+Enfield Town,weaver,910GENFLDTN,Liverpool Street
+Epping,central,940GZZLUEPG,"Westbound? (Ealing Broadway, West Ruislip)"
+Euston,lioness,910GEUSTON,Watford Junction
+Euston,northern,940GZZLUEUS,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Euston,victoria,940GZZLUEUS,Southbound (Brixton); Northbound (Walthamstow Central)
-Euston Square,circle,940GZZLUESQ,Eastbound (Edgware Road)
+Euston Square,circle,940GZZLUESQ,Westbound (Hammersmith); Eastbound (Edgware Road)
 Euston Square,hammersmith-city,940GZZLUESQ,Westbound (Hammersmith); Eastbound (Barking)
-Euston Square,metropolitan,940GZZLUESQ,"Westbound (Chesham, Uxbridge); Eastbound (Aldgate)"
-Fairlop,central,940GZZLUFLP,Outer rail (Ealing Broadway); Inner rail (Hainault)
-Farringdon,circle,940GZZLUFCN,Eastbound (Edgware Road)
-Farringdon,elizabeth,910GFRNDXR,"Platform B (Paddington); Platform A (Abbey Wood, Stratford)"
+Euston Square,metropolitan,940GZZLUESQ,"Westbound (Amersham, Chesham, Uxbridge, Watford); Eastbound (Aldgate)"
+Fairlop,central,940GZZLUFLP,"Outer rail (Ealing Broadway, West Ruislip); Inner rail (Hainault)"
+Farringdon,circle,940GZZLUFCN,Westbound (Hammersmith); Eastbound (Edgware Road)
+Farringdon,elizabeth,910GFRNDXR,"Platform A (Abbey Wood, Shenfield, Stratford); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
 Farringdon,hammersmith-city,940GZZLUFCN,Westbound (Hammersmith); Eastbound (Barking)
-Farringdon,metropolitan,940GZZLUFCN,Westbound (Uxbridge); Eastbound (Aldgate)
+Farringdon,metropolitan,940GZZLUFCN,"Westbound (Amersham, Chesham, Uxbridge, Watford); Eastbound (Aldgate)"
 Finchley Central,northern,940GZZLUFYC,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet, Mill Hill East)"
-Finchley Road,jubilee,940GZZLUFYR,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
-Finchley Road,metropolitan,940GZZLUFYR,"Southbound (Aldgate, Baker Street); Northbound (Chesham, Uxbridge, Watford)"
-Finchley Road & Frognal,mildmay,910GFNCHLYR,"Clapham Junction, Richmond, Stratford"
-Finsbury Park,piccadilly,940GZZLUFPK,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
+Finchley Road,jubilee,940GZZLUFYR,Northbound (Stanmore); Southbound (Stratford)
+Finchley Road,metropolitan,940GZZLUFYR,"Northbound (Amersham, Chesham, Uxbridge, Watford); Southbound (Aldgate)"
+Finchley Road & Frognal,mildmay,910GFNCHLYR,"Stratford; Clapham Junction, Richmond"
+Finsbury Park,piccadilly,940GZZLUFPK,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
 Finsbury Park,victoria,940GZZLUFPK,Southbound (Brixton); Northbound (Walthamstow Central)
-Forest Gate,elizabeth,910GFRSTGT,None seen when this list was made
-Forest Hill,windrush,910GFORESTH,"Crystal Palace, Highbury & Islington, West Croydon"
-Fulham Broadway,district,940GZZLUFBY,Westbound (Wimbledon); Eastbound (Tower Hill)
-Gallions Reach,dlr,940GZZDLGAL,"Beckton, Tower Gateway"
-Gants Hill,central,940GZZLUGTH,"Outer rail (Ealing Broadway, White City); Inner rail (Hainault)"
-Gidea Park,elizabeth,910GGIDEAPK,"Romford, Shenfield"
-Gloucester Road,circle,940GZZLUGTR,Westbound (Edgware Road); Eastbound (Hammersmith)
+Forest Gate,elizabeth,910GFRSTGT,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
+Forest Hill,windrush,910GFORESTH,"Highbury & Islington; Crystal Palace, West Croydon"
+Fulham Broadway,district,940GZZLUFBY,"Westbound (Wimbledon); Eastbound (Edgware Road, Upminster)"
+Gallions Reach,dlr,940GZZDLGAL,Tower Gateway; Beckton
+Gants Hill,central,940GZZLUGTH,"Outer rail (Ealing Broadway, West Ruislip); Inner rail (Hainault)"
+Gidea Park,elizabeth,910GGIDEAPK,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street, Romford"
+Gloucester Road,circle,940GZZLUGTR,Eastbound (Hammersmith); Westbound (Edgware Road)
 Gloucester Road,district,940GZZLUGTR,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
-Gloucester Road,piccadilly,940GZZLUGTR,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Golders Green,northern,940GZZLUGGN,"Southbound (Kennington, Morden); Northbound (Edgware)"
-Goldhawk Road,circle,940GZZLUGHK,Eastbound (Edgware Road)
+Gloucester Road,piccadilly,940GZZLUGTR,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Golders Green,northern,940GZZLUGGN,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Goldhawk Road,circle,940GZZLUGHK,Westbound (Hammersmith); Eastbound (Edgware Road)
 Goldhawk Road,hammersmith-city,940GZZLUGHK,Westbound (Hammersmith); Eastbound (Barking)
-Goodge Street,northern,940GZZLUGDG,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Goodmayes,elizabeth,910GGODMAYS,None seen when this list was made
-Gospel Oak,mildmay,910GGOSPLOK,"Clapham Junction, Richmond, Stratford"
+Goodge Street,northern,940GZZLUGDG,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Goodmayes,elizabeth,910GGODMAYS,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
+Gospel Oak,mildmay,910GGOSPLOK,"Stratford; Clapham Junction, Richmond"
 Gospel Oak,suffragette,910GGOSPLOK,Barking Riverside
-Grange Hill,central,940GZZLUGGH,Outer rail (Hainault)
-Great Portland Street,circle,940GZZLUGPS,Eastbound (Edgware Road)
+Grange Hill,central,940GZZLUGGH,Inner rail (West Ruislip); Outer rail (Hainault)
+Great Portland Street,circle,940GZZLUGPS,Westbound (Hammersmith); Eastbound (Edgware Road)
 Great Portland Street,hammersmith-city,940GZZLUGPS,Westbound (Hammersmith); Eastbound (Barking)
-Great Portland Street,metropolitan,940GZZLUGPS,"Westbound (Chesham, Uxbridge); Eastbound (Aldgate)"
-Green Park,jubilee,940GZZLUGPK,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
-Green Park,piccadilly,940GZZLUGPK,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
+Great Portland Street,metropolitan,940GZZLUGPS,"Westbound (Amersham, Chesham, Uxbridge, Watford); Eastbound (Aldgate)"
+Green Park,jubilee,940GZZLUGPK,Northbound (Stanmore); Southbound (Stratford)
+Green Park,piccadilly,940GZZLUGPK,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
 Green Park,victoria,940GZZLUGPK,Southbound (Brixton); Northbound (Walthamstow Central)
-Greenford,central,940GZZLUGFD,Westbound (West Ruislip); Eastbound (Epping)
-Greenwich,dlr,940GZZDLGRE,"Bank, Lewisham"
-Gunnersbury,district,940GZZLUGBY,Westbound (Richmond)
-Gunnersbury,mildmay,910GGNRSBRY,"Richmond, Stratford"
-Hackney Central,mildmay,910GHACKNYC,"Clapham Junction, Richmond, Stratford"
-Hackney Downs,weaver,910GHAKNYNM,"Cheshunt, Chingford, Enfield Town, London Liverpool Street"
-Hackney Wick,mildmay,910GHACKNYW,"Clapham Junction, Richmond, Stratford"
-Haggerston,windrush,910GHAGGERS,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Hainault,central,940GZZLUHLT,Inner rail (Ealing Broadway)
-Hammersmith (Dist&Picc Line),district,940GZZLUHSD,"Westbound (Ealing Broadway, Richmond); Eastbound (Upminster)"
-Hammersmith (Dist&Picc Line),piccadilly,940GZZLUHSD,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Hammersmith (H&C Line),circle,940GZZLUHSC,None seen when this list was made
-Hammersmith (H&C Line),hammersmith-city,940GZZLUHSC,"Eastbound (Barking, Edgware Road)"
-Hampstead,northern,940GZZLUHTD,"Southbound (Kennington, Morden); Northbound (Edgware)"
-Hampstead Heath,mildmay,910GHMPSTDH,"Clapham Junction, Richmond, Stratford"
-Hanger Lane,central,940GZZLUHGR,Westbound (West Ruislip); Eastbound (Epping)
-Hanwell,elizabeth,910GHANWELL,None seen when this list was made
-Harlesden,bakerloo,940GZZLUHSN,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Stonebridge Park)"
-Harlesden,lioness,910GHARLSDN,"London Euston, Watford Junction"
-Harold Wood,elizabeth,910GHRLDWOD,"Romford, Shenfield"
-Harringay Green Lanes,suffragette,910GHRGYGL,"Barking Riverside, Gospel Oak"
+Greenford,central,940GZZLUGFD,"Westbound (West Ruislip); Eastbound (Epping, Hainault)"
+Greenwich,dlr,940GZZDLGRE,"Bank, Stratford; Lewisham"
+Gunnersbury,district,940GZZLUGBY,"Westbound (Richmond); Eastbound (Edgware Road, Upminster)"
+Gunnersbury,mildmay,910GGNRSBRY,Stratford; Richmond
+Hackney Central,mildmay,910GHACKNYC,"Stratford; Clapham Junction, Richmond"
+Hackney Downs,weaver,910GHAKNYNM,"Liverpool Street; Cheshunt, Chingford, Enfield Town"
+Hackney Wick,mildmay,910GHACKNYW,"Stratford; Clapham Junction, Richmond"
+Haggerston,windrush,910GHAGGERS,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Hainault,central,940GZZLUHLT,"Inner rail (Ealing Broadway, West Ruislip)"
+Hammersmith (District and Piccadilly),district,940GZZLUHSD,"Westbound (Ealing Broadway, Richmond); Eastbound (Edgware Road, Upminster)"
+Hammersmith (District and Piccadilly),piccadilly,940GZZLUHSD,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Hammersmith (Hammersmith & City and Circle),circle,940GZZLUHSC,Eastbound? (Edgware Road)
+Hammersmith (Hammersmith & City and Circle),hammersmith-city,940GZZLUHSC,Eastbound (Barking)
+Hampstead,northern,940GZZLUHTD,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Hampstead Heath,mildmay,910GHMPSTDH,"Stratford; Clapham Junction, Richmond"
+Hanger Lane,central,940GZZLUHGR,"Westbound (West Ruislip); Eastbound (Epping, Hainault)"
+Hanwell,elizabeth,910GHANWELL,"Abbey Wood, Paddington, Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Reading"
+Harlesden,bakerloo,940GZZLUHSN,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Harlesden,lioness,910GHARLSDN,Euston; Watford Junction
+Harold Wood,elizabeth,910GHRLDWOD,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street, Romford"
+Harringay Green Lanes,suffragette,910GHRGYGL,Gospel Oak; Barking Riverside
 Harrow & Wealdstone,bakerloo,940GZZLUHAW,Southbound (Elephant & Castle)
-Harrow & Wealdstone,lioness,910GHROW,"London Euston, Watford Junction"
-Harrow-on-the-Hill,metropolitan,940GZZLUHOH,"Southbound (Aldgate); Northbound (Uxbridge, Watford)"
-Hatch End,lioness,910GHTCHEND,"London Euston, Watford Junction"
+Harrow & Wealdstone,lioness,910GHROW,Euston; Watford Junction
+Harrow-on-the-Hill,metropolitan,940GZZLUHOH,"Northbound (Amersham, Chesham, Uxbridge, Watford); Southbound (Aldgate)"
+Hatch End,lioness,910GHTCHEND,Euston; Watford Junction
 Hatton Cross,piccadilly,940GZZLUHNX,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
-Hayes & Harlington,elizabeth,910GHAYESAH,None seen when this list was made
-Headstone Lane,lioness,910GHEDSTNL,"London Euston, Watford Junction"
-Heathrow Terminal 4,elizabeth,910GHTRWTM4,None seen when this list was made
+Hayes & Harlington,elizabeth,910GHAYESAH,"Abbey Wood, Paddington, Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Reading"
+Headstone Lane,lioness,910GHEDSTNL,Euston; Watford Junction
+Heathrow Terminal 4,elizabeth,910GHTRWTM4,"Abbey Wood, Paddington, Shenfield"
 Heathrow Terminal 4,piccadilly,940GZZLUHR4,Westbound (Cockfosters)
-Heathrow Terminal 5,elizabeth,910GHTRWTM5,None seen when this list was made
-Heathrow Terminal 5,piccadilly,940GZZLUHR5,None seen when this list was made
-Heathrow Terminals 2 & 3,elizabeth,910GHTRWAPT,None seen when this list was made
+Heathrow Terminal 5,elizabeth,910GHTRWTM5,"Abbey Wood, Paddington, Shenfield"
+Heathrow Terminal 5,piccadilly,940GZZLUHR5,Eastbound? (Cockfosters)
+Heathrow Terminals 2 & 3,elizabeth,910GHTRWAPT,"Abbey Wood, Paddington, Shenfield; Heathrow Terminal 4, Heathrow Terminal 5"
 Heathrow Terminals 2 & 3,piccadilly,940GZZLUHRC,Westbound (Heathrow Terminal 5); Eastbound (Cockfosters)
-Hendon Central,northern,940GZZLUHCL,"Southbound (Kennington, Morden); Northbound (Edgware)"
-Heron Quays,dlr,940GZZDLHEQ,"Bank, Lewisham"
+Hendon Central,northern,940GZZLUHCL,"Southbound (Battersea Power Station, Morden); Northbound (Edgware)"
+Heron Quays,dlr,940GZZDLHEQ,"Bank, Stratford; Lewisham"
 High Barnet,northern,940GZZLUHBT,"Southbound (Battersea Power Station, Morden)"
 High Street Kensington,circle,940GZZLUHSK,Westbound (Hammersmith); Eastbound (Edgware Road)
-High Street Kensington,district,940GZZLUHSK,Westbound (Wimbledon)
-Highams Park,weaver,910GHGHMSPK,"Chingford, London Liverpool Street"
-Highbury & Islington,mildmay,910GHGHI,"Clapham Junction, Richmond, Stratford"
+High Street Kensington,district,940GZZLUHSK,"Westbound (Ealing Broadway, Kensington (Olympia), Richmond, Wimbledon); Eastbound (Edgware Road)"
+Highams Park,weaver,910GHGHMSPK,Liverpool Street; Chingford
+Highbury & Islington,mildmay,910GHGHI,"Stratford; Clapham Junction, Richmond"
 Highbury & Islington,victoria,940GZZLUHAI,Southbound (Brixton); Northbound (Walthamstow Central)
-Highbury & Islington,windrush,910GHGHI,"Crystal Palace, West Croydon"
+Highbury & Islington,windrush,910GHGHI,"Clapham Junction, Crystal Palace, New Cross, West Croydon"
 Highgate,northern,940GZZLUHGT,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet, Mill Hill East)"
-Hillingdon,metropolitan,940GZZLUHGD,Westbound (Uxbridge)
-Hillingdon,piccadilly,940GZZLUHGD,None seen when this list was made
-Holborn,central,940GZZLUHBN,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Debden, Epping, Hainault, Loughton)"
-Holborn,piccadilly,940GZZLUHBN,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Holland Park,central,940GZZLUHPK,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Epping, Hainault, Loughton)"
-Holloway Road,piccadilly,940GZZLUHWY,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Homerton,mildmay,910GHOMRTON,"Clapham Junction, Richmond, Stratford"
-Honor Oak Park,windrush,910GHONROPK,"Crystal Palace, Highbury & Islington, West Croydon"
-Hornchurch,district,940GZZLUHCH,Westbound (Richmond); Eastbound (Upminster)
+Hillingdon,metropolitan,940GZZLUHGD,Westbound (Uxbridge); Eastbound (Aldgate)
+Hillingdon,piccadilly,940GZZLUHGD,Westbound? (Uxbridge); Eastbound? (Cockfosters)
+Holborn,central,940GZZLUHBN,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Holborn,piccadilly,940GZZLUHBN,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Holland Park,central,940GZZLUHPK,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Holloway Road,piccadilly,940GZZLUHWY,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Homerton,mildmay,910GHOMRTON,"Stratford; Clapham Junction, Richmond"
+Honor Oak Park,windrush,910GHONROPK,"Highbury & Islington; Crystal Palace, West Croydon"
+Hornchurch,district,940GZZLUHCH,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Hounslow Central,piccadilly,940GZZLUHWC,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
 Hounslow East,piccadilly,940GZZLUHWE,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
 Hounslow West,piccadilly,940GZZLUHWT,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
-Hoxton,windrush,910GHOXTON,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Hyde Park Corner,piccadilly,940GZZLUHPC,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Ickenham,metropolitan,940GZZLUICK,Westbound (Uxbridge)
-Ickenham,piccadilly,940GZZLUICK,None seen when this list was made
-Ilford,elizabeth,910GILFORD,None seen when this list was made
-Imperial Wharf,mildmay,910GCSEAH,"Clapham Junction, Stratford"
-Island Gardens,dlr,940GZZDLISL,"Bank, Lewisham"
-Iver,elizabeth,910GIVER,None seen when this list was made
+Hoxton,windrush,910GHOXTON,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Hyde Park Corner,piccadilly,940GZZLUHPC,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Ickenham,metropolitan,940GZZLUICK,Westbound (Uxbridge); Eastbound (Aldgate)
+Ickenham,piccadilly,940GZZLUICK,Westbound? (Uxbridge); Eastbound? (Cockfosters)
+Ilford,elizabeth,910GILFORD,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
+Imperial Wharf,mildmay,910GCSEAH,Stratford; Clapham Junction
+Island Gardens,dlr,940GZZDLISL,"Bank, Stratford; Lewisham"
+Iver,elizabeth,910GIVER,"Abbey Wood, Paddington; Reading"
 Kennington,northern,940GZZLUKNG,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Kensal Green,bakerloo,940GZZLUKSL,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Stonebridge Park)"
-Kensal Green,lioness,910GKENSLG,"London Euston, Watford Junction"
-Kensal Rise,mildmay,910GKENR,"Clapham Junction, Richmond, Stratford"
-Kensington,district,940GZZLUKOY,None seen when this list was made
-Kensington,mildmay,910GKENOLYM,"Clapham Junction, Stratford"
+Kensal Green,bakerloo,940GZZLUKSL,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Kensal Green,lioness,910GKENSLG,Euston; Watford Junction
+Kensal Rise,mildmay,910GKENR,"Stratford; Clapham Junction, Richmond"
+Kensington (Olympia),district,940GZZLUKOY,Outer rail? (Edgware Road)
+Kensington (Olympia),mildmay,910GKENOLYM,Stratford; Clapham Junction
 Kentish Town,northern,940GZZLUKSH,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet, Mill Hill East)"
-Kentish Town West,mildmay,910GKNTSHTW,"Clapham Junction, Richmond, Stratford"
+Kentish Town West,mildmay,910GKNTSHTW,"Stratford; Clapham Junction, Richmond"
 Kenton,bakerloo,940GZZLUKEN,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
-Kenton,lioness,910GKTON,"London Euston, Watford Junction"
-Kew Gardens,district,940GZZLUKWG,Westbound (Richmond)
-Kew Gardens,mildmay,910GKEWGRDN,"Richmond, Stratford"
-Kilburn,jubilee,940GZZLUKBN,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
-Kilburn High Road,lioness,910GKLBRNHR,"London Euston, Watford Junction"
-Kilburn Park,bakerloo,940GZZLUKPK,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park, Stonebridge Park)"
-King George V,dlr,940GZZDLKGV,"Bank, Stratford International, Woolwich Arsenal"
-King's Cross St. Pancras,circle,940GZZLUKSX,Eastbound (Edgware Road)
+Kenton,lioness,910GKTON,Euston; Watford Junction
+Kew Gardens,district,940GZZLUKWG,"Westbound (Richmond); Eastbound (Edgware Road, Upminster)"
+Kew Gardens,mildmay,910GKEWGRDN,Stratford; Richmond
+Kilburn,jubilee,940GZZLUKBN,Northbound (Stanmore); Southbound (Stratford)
+Kilburn High Road,lioness,910GKLBRNHR,Euston; Watford Junction
+Kilburn Park,bakerloo,940GZZLUKPK,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+King George V,dlr,940GZZDLKGV,"Bank, Stratford International; Woolwich Arsenal"
+King's Cross St. Pancras,circle,940GZZLUKSX,Westbound (Hammersmith); Eastbound (Edgware Road)
 King's Cross St. Pancras,hammersmith-city,940GZZLUKSX,Westbound (Hammersmith); Eastbound (Barking)
-King's Cross St. Pancras,metropolitan,940GZZLUKSX,"Westbound (Chesham, Uxbridge); Eastbound (Aldgate)"
+King's Cross St. Pancras,metropolitan,940GZZLUKSX,"Westbound (Amersham, Chesham, Uxbridge, Watford); Eastbound (Aldgate)"
 King's Cross St. Pancras,northern,940GZZLUKSX,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-King's Cross St. Pancras,piccadilly,940GZZLUKSX,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
+King's Cross St. Pancras,piccadilly,940GZZLUKSX,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
 King's Cross St. Pancras,victoria,940GZZLUKSX,Southbound (Brixton); Northbound (Walthamstow Central)
-Kingsbury,jubilee,940GZZLUKBY,Southbound (Stratford); Northbound (Stanmore)
-Knightsbridge,piccadilly,940GZZLUKNB,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Ladbroke Grove,circle,940GZZLULAD,Eastbound (Edgware Road)
+Kingsbury,jubilee,940GZZLUKBY,Northbound (Stanmore); Southbound (Stratford)
+Knightsbridge,piccadilly,940GZZLUKNB,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Ladbroke Grove,circle,940GZZLULAD,Westbound (Hammersmith); Eastbound (Edgware Road)
 Ladbroke Grove,hammersmith-city,940GZZLULAD,Westbound (Hammersmith); Eastbound (Barking)
-Lambeth North,bakerloo,940GZZLULBN,Southbound (Elephant & Castle)
-Lancaster Gate,central,940GZZLULGT,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Epping, Hainault, Loughton)"
-Langdon Park,dlr,940GZZDLLDP,"Canary Wharf, Stratford"
-Langley,elizabeth,910GLANGLEY,None seen when this list was made
-Latimer Road,circle,940GZZLULRD,Eastbound (Edgware Road)
+Lambeth North,bakerloo,940GZZLULBN,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Lancaster Gate,central,940GZZLULGT,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Langdon Park,dlr,940GZZDLLDP,Stratford; Canary Wharf
+Langley,elizabeth,910GLANGLEY,"Abbey Wood, Paddington; Reading"
+Latimer Road,circle,940GZZLULRD,Westbound (Hammersmith); Eastbound (Edgware Road)
 Latimer Road,hammersmith-city,940GZZLULRD,Westbound (Hammersmith); Eastbound (Barking)
-Leicester Square,northern,940GZZLULSQ,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (High Barnet, Mill Hill East)"
-Leicester Square,piccadilly,940GZZLULSQ,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Lewisham,dlr,940GZZDLLEW,Bank
-Leyton,central,940GZZLULYN,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Debden, Epping, Hainault, Loughton)"
-Leyton Midland Road,suffragette,910GLEYTNMR,"Barking Riverside, Gospel Oak"
-Leytonstone,central,940GZZLULYS,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Debden, Epping, Hainault, Loughton)"
-Leytonstone High Road,suffragette,910GLYTNSHR,"Barking Riverside, Gospel Oak"
-Limehouse,dlr,940GZZDLLIM,"Bank, Beckton, Lewisham, Tower Gateway, Woolwich Arsenal"
-Liverpool Street,central,940GZZLULVT,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Debden, Epping, Hainault, Loughton)"
-Liverpool Street,circle,940GZZLULVT,Eastbound (Edgware Road)
-Liverpool Street,elizabeth,910GLIVSTLL,"Platform B (Paddington); Platform A (Abbey Wood, Stratford)"
+Leicester Square,northern,940GZZLULSQ,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Leicester Square,piccadilly,940GZZLULSQ,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Lewisham,dlr,940GZZDLLEW,"Bank, Stratford"
+Leyton,central,940GZZLULYN,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Leyton Midland Road,suffragette,910GLEYTNMR,Gospel Oak; Barking Riverside
+Leytonstone,central,940GZZLULYS,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Leytonstone High Road,suffragette,910GLYTNSHR,Gospel Oak; Barking Riverside
+Limehouse,dlr,940GZZDLLIM,"Bank, Tower Gateway; Beckton, Lewisham, Woolwich Arsenal"
+Liverpool Street,central,940GZZLULVT,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Liverpool Street,circle,940GZZLULVT,Westbound (Hammersmith); Eastbound (Edgware Road)
+Liverpool Street,elizabeth,910GLIVSTLL,"Platform A (Abbey Wood, Shenfield, Stratford); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
 Liverpool Street,hammersmith-city,940GZZLULVT,Westbound (Hammersmith); Eastbound (Barking)
-Liverpool Street,metropolitan,940GZZLULVT,Eastbound (Aldgate)
-London Bridge,jubilee,940GZZLULNB,"Westbound (Stanmore, Wembley Park, Willesden Green); Eastbound (Stratford)"
+Liverpool Street,metropolitan,940GZZLULVT,"Westbound (Amersham, Chesham, Uxbridge, Watford); Eastbound (Aldgate)"
+Liverpool Street (main station),elizabeth,910GLIVST,"Platform A (Shenfield, Stratford)"
+Liverpool Street (main station),weaver,910GLIVST,"Cheshunt, Chingford, Enfield Town"
+London Bridge,jubilee,940GZZLULNB,Westbound (Stanmore); Eastbound (Stratford)
 London Bridge,northern,940GZZLULNB,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-London City Airport,dlr,940GZZDLLCA,"Bank, Stratford International, Woolwich Arsenal"
-London Euston,lioness,910GEUSTON,Watford Junction
-London Fields,weaver,910GLONFLDS,"Cheshunt, Enfield Town, London Liverpool Street"
-London Liverpool Street,elizabeth,910GLIVST,"Platform B (Paddington); Platform A (Abbey Wood, Stratford)"
-London Liverpool Street,weaver,910GLIVST,"Cheshunt, Chingford, Enfield Town"
-London Paddington,elizabeth,910GPADTON,"Platform B (Paddington); Platform A (Abbey Wood, Stratford)"
-Loughton,central,940GZZLULGN,Westbound (West Ruislip); Eastbound (Epping); North Acton
-Maida Vale,bakerloo,940GZZLUMVL,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park, Stonebridge Park)"
-Maidenhead,elizabeth,910GMDNHEAD,None seen when this list was made
-Manor House,piccadilly,940GZZLUMRH,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Manor Park,elizabeth,910GMANRPK,None seen when this list was made
-Mansion House,circle,940GZZLUMSH,Westbound (Edgware Road); Eastbound (Hammersmith)
-Mansion House,district,940GZZLUMSH,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Tower Hill, Upminster)"
-Marble Arch,central,940GZZLUMBA,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Epping, Hainault, Loughton)"
-Maryland,elizabeth,910GMRYLAND,None seen when this list was made
-Marylebone,bakerloo,940GZZLUMYB,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park, Stonebridge Park)"
-Mile End,central,940GZZLUMED,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Debden, Epping, Hainault, Loughton)"
-Mile End,district,940GZZLUMED,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
+London City Airport,dlr,940GZZDLLCA,"Bank, Stratford International; Woolwich Arsenal"
+London Fields,weaver,910GLONFLDS,"Liverpool Street; Cheshunt, Chingford, Enfield Town"
+Loughton,central,940GZZLULGN,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping)"
+Maida Vale,bakerloo,940GZZLUMVL,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Maidenhead,elizabeth,910GMDNHEAD,"Abbey Wood, Paddington; Reading"
+Manor House,piccadilly,940GZZLUMRH,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Manor Park,elizabeth,910GMANRPK,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
+Mansion House,circle,940GZZLUMSH,Eastbound (Hammersmith); Westbound (Edgware Road)
+Mansion House,district,940GZZLUMSH,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Marble Arch,central,940GZZLUMBA,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Maryland,elizabeth,910GMRYLAND,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
+Marylebone,bakerloo,940GZZLUMYB,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Mile End,central,940GZZLUMED,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Mile End,district,940GZZLUMED,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Mile End,hammersmith-city,940GZZLUMED,Westbound (Hammersmith); Eastbound (Barking)
 Mill Hill East,northern,940GZZLUMHL,Southbound (Morden)
-Monument,circle,940GZZLUMMT,Westbound (Edgware Road); Eastbound (Hammersmith)
-Monument,district,940GZZLUMMT,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Tower Hill, Upminster)"
-Moor Park,metropolitan,940GZZLUMPK,"Southbound (Aldgate); Northbound (Chesham, Watford)"
-Moorgate,circle,940GZZLUMGT,Eastbound (Edgware Road)
+Monument,circle,940GZZLUMMT,Eastbound (Hammersmith); Westbound (Edgware Road)
+Monument,district,940GZZLUMMT,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Moor Park,metropolitan,940GZZLUMPK,"Northbound (Amersham, Chesham, Watford); Southbound (Aldgate)"
+Moorgate,circle,940GZZLUMGT,Westbound (Hammersmith); Eastbound (Edgware Road)
 Moorgate,hammersmith-city,940GZZLUMGT,Westbound (Hammersmith); Eastbound (Barking)
-Moorgate,metropolitan,940GZZLUMGT,Eastbound (Aldgate)
+Moorgate,metropolitan,940GZZLUMGT,"Westbound (Amersham, Chesham, Uxbridge, Watford); Eastbound (Aldgate)"
 Moorgate,northern,940GZZLUMGT,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Morden,northern,940GZZLUMDN,"Northbound (Edgware, High Barnet)"
-Mornington Crescent,northern,940GZZLUMTC,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Mudchute,dlr,940GZZDLMUD,"Bank, Lewisham"
-Neasden,jubilee,940GZZLUNDN,"Southbound (Stratford); Northbound (Stanmore, Wembley Park)"
-New Cross Gate,windrush,910GNEWXGTE,"Crystal Palace, Highbury & Islington, West Croydon"
-Newbury Park,central,940GZZLUNBP,"Outer rail (Ealing Broadway, White City); Inner rail (Hainault)"
-Nine Elms,northern,940GZZNEUGST,Southbound (Battersea Power Station); Northbound (Mill Hill East)
-North Acton,central,940GZZLUNAN,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault, Loughton)"
-North Ealing,piccadilly,940GZZLUNEN,Westbound (Rayners Lane); Eastbound (Cockfosters)
-North Greenwich,jubilee,940GZZLUNGW,"Westbound (Stanmore, Wembley Park); Eastbound (Stratford)"
-North Harrow,metropolitan,940GZZLUNHA,"Southbound (Aldgate); Northbound (Chesham, Watford)"
+Morden,northern,940GZZLUMDN,"Northbound (Edgware, High Barnet, Mill Hill East)"
+Mornington Crescent,northern,940GZZLUMTC,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Mudchute,dlr,940GZZDLMUD,"Bank, Stratford; Lewisham"
+Neasden,jubilee,940GZZLUNDN,Northbound (Stanmore); Southbound (Stratford)
+New Cross,windrush,910GNWCRELL,No live trains from TfL at this station
+New Cross Gate,windrush,910GNEWXGTE,"Highbury & Islington; Crystal Palace, West Croydon"
+Newbury Park,central,940GZZLUNBP,"Outer rail (Ealing Broadway, West Ruislip); Inner rail (Hainault)"
+Nine Elms,northern,940GZZNEUGST,"Southbound (Battersea Power Station); Northbound (Edgware, High Barnet)"
+North Acton,central,940GZZLUNAN,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+North Ealing,piccadilly,940GZZLUNEN,Westbound (Uxbridge); Eastbound (Cockfosters)
+North Greenwich,jubilee,940GZZLUNGW,Westbound (Stanmore); Eastbound (Stratford)
+North Harrow,metropolitan,940GZZLUNHA,"Northbound (Amersham, Chesham, Watford); Southbound (Aldgate)"
 North Wembley,bakerloo,940GZZLUNWY,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
-North Wembley,lioness,910GNWEMBLY,"London Euston, Watford Junction"
-Northfields,piccadilly,940GZZLUNFD,"Westbound (Arnos Grove, Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
-Northolt,central,940GZZLUNHT,Westbound (West Ruislip)
-Northwick Park,metropolitan,940GZZLUNKP,"Northbound (Uxbridge, Watford)"
-Northwood,metropolitan,940GZZLUNOW,"Southbound (Aldgate); Northbound (Chesham, Watford)"
-Northwood Hills,metropolitan,940GZZLUNWH,"Southbound (Aldgate); Northbound (Chesham, Watford)"
-Norwood Junction,windrush,910GNORWDJ,"Highbury & Islington, West Croydon"
-Notting Hill Gate,central,940GZZLUNHG,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Epping, Hainault, Loughton)"
-Notting Hill Gate,circle,940GZZLUNHG,Outer rail (Edgware Road)
-Notting Hill Gate,district,940GZZLUNHG,None seen when this list was made
-Oakwood,piccadilly,940GZZLUOAK,Eastbound (Cockfosters)
+North Wembley,lioness,910GNWEMBLY,Euston; Watford Junction
+Northfields,piccadilly,940GZZLUNFD,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
+Northolt,central,940GZZLUNHT,"Westbound (West Ruislip); Eastbound (Epping, Hainault)"
+Northwick Park,metropolitan,940GZZLUNKP,"Northbound (Amersham, Chesham, Uxbridge, Watford); Southbound (Aldgate)"
+Northwood,metropolitan,940GZZLUNOW,"Northbound (Amersham, Chesham, Watford); Southbound (Aldgate)"
+Northwood Hills,metropolitan,940GZZLUNWH,"Northbound (Amersham, Chesham, Watford); Southbound (Aldgate)"
+Norwood Junction,windrush,910GNORWDJ,Highbury & Islington; West Croydon
+Notting Hill Gate,central,940GZZLUNHG,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Notting Hill Gate,circle,940GZZLUNHG,Inner rail (Hammersmith); Outer rail (Edgware Road)
+Notting Hill Gate,district,940GZZLUNHG,"Westbound? (Ealing Broadway, Kensington (Olympia), Richmond, Wimbledon); Outer rail? (Edgware Road)"
+Oakwood,piccadilly,940GZZLUOAK,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
 Old Street,northern,940GZZLUODS,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Osterley,piccadilly,940GZZLUOSY,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
 Oval,northern,940GZZLUOVL,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Oxford Circus,bakerloo,940GZZLUOXC,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park)"
-Oxford Circus,central,940GZZLUOXC,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Debden, Epping, Hainault, Loughton)"
+Oxford Circus,bakerloo,940GZZLUOXC,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Oxford Circus,central,940GZZLUOXC,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
 Oxford Circus,victoria,940GZZLUOXC,Southbound (Brixton); Northbound (Walthamstow Central)
-Paddington,bakerloo,940GZZLUPAC,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park, Stonebridge Park)"
-Paddington,circle,940GZZLUPAC,Outer rail (Edgware Road)
-Paddington,district,940GZZLUPAC,Outer rail (Edgware Road)
-Paddington,elizabeth,910GPADTLL,"Platform A (Abbey Wood, Stratford)"
-Paddington (H&C Line)-Underground,circle,940GZZLUPAH,Eastbound (Edgware Road)
-Paddington (H&C Line)-Underground,hammersmith-city,940GZZLUPAH,Westbound (Hammersmith); Eastbound (Barking)
-Park Royal,piccadilly,940GZZLUPKR,Westbound (Rayners Lane); Eastbound (Cockfosters)
-Parsons Green,district,940GZZLUPSG,Westbound (Wimbledon); Eastbound (Tower Hill)
-Peckham Rye,windrush,910GPCKHMRY,"Clapham Junction, Dalston Junction"
-Penge West,windrush,910GPENEW,"Highbury & Islington, West Croydon"
-Perivale,central,940GZZLUPVL,Westbound (West Ruislip); Eastbound (Epping)
-Piccadilly Circus,bakerloo,940GZZLUPCC,Southbound (Elephant & Castle); Northbound (Queen's Park)
-Piccadilly Circus,piccadilly,940GZZLUPCC,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
+Paddington,bakerloo,940GZZLUPAC,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Paddington,circle,940GZZLUPAC,Inner rail (Hammersmith); Outer rail (Edgware Road)
+Paddington,district,940GZZLUPAC,"Inner rail (Ealing Broadway, Kensington (Olympia), Richmond, Wimbledon); Outer rail (Edgware Road)"
+Paddington,elizabeth,910GPADTLL,"Platform A (Abbey Wood, Shenfield, Stratford); Heathrow Terminal 4, Heathrow Terminal 5, Reading"
+Paddington (Hammersmith & City and Circle),circle,940GZZLUPAH,Westbound (Hammersmith); Eastbound (Edgware Road)
+Paddington (Hammersmith & City and Circle),hammersmith-city,940GZZLUPAH,Westbound (Hammersmith); Eastbound (Barking)
+Paddington (main station),elizabeth,910GPADTON,"Heathrow Terminal 4, Heathrow Terminal 5, Reading"
+Park Royal,piccadilly,940GZZLUPKR,Westbound (Uxbridge); Eastbound (Cockfosters)
+Parsons Green,district,940GZZLUPSG,"Westbound (Wimbledon); Eastbound (Edgware Road, Upminster)"
+Peckham Rye,windrush,910GPCKHMRY,"Dalston Junction, Highbury & Islington; Clapham Junction"
+Penge West,windrush,910GPENEW,Highbury & Islington; West Croydon
+Perivale,central,940GZZLUPVL,"Westbound (West Ruislip); Eastbound (Epping, Hainault)"
+Piccadilly Circus,bakerloo,940GZZLUPCC,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Piccadilly Circus,piccadilly,940GZZLUPCC,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
 Pimlico,victoria,940GZZLUPCO,Southbound (Brixton); Northbound (Walthamstow Central)
-Pinner,metropolitan,940GZZLUPNR,"Southbound (Aldgate); Northbound (Chesham, Watford)"
-Plaistow,district,940GZZLUPLW,"Westbound (Ealing Broadway, Richmond); Eastbound (Barking, Upminster)"
+Pinner,metropolitan,940GZZLUPNR,"Northbound (Amersham, Chesham, Watford); Southbound (Aldgate)"
+Plaistow,district,940GZZLUPLW,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Plaistow,hammersmith-city,940GZZLUPLW,Westbound (Hammersmith); Eastbound (Barking)
-Pontoon Dock,dlr,940GZZDLPDK,"Bank, Stratford International, Woolwich Arsenal"
-Poplar,dlr,940GZZDLPOP,"Bank, Beckton, Canary Wharf, Stratford, Tower Gateway, Woolwich Arsenal"
-Preston Road,metropolitan,940GZZLUPRD,"Southbound (Aldgate, Baker Street); Northbound (Uxbridge, Watford)"
-Prince Regent,dlr,940GZZDLPRE,"Beckton, Tower Gateway"
-Pudding Mill Lane,dlr,940GZZDLPUD,"Canary Wharf, Stratford"
-Putney Bridge,district,940GZZLUPYB,Westbound (Wimbledon)
-Queen's Park,bakerloo,940GZZLUQPS,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Stonebridge Park)"
-Queens Park,lioness,910GQPRK,"London Euston, Watford Junction"
-Queens Road Peckham,windrush,910GPCKHMQD,"Clapham Junction, Dalston Junction"
-Queensbury,jubilee,940GZZLUQBY,Southbound (Stratford); Northbound (Stanmore)
-Queensway,central,940GZZLUQWY,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Epping, Hainault, Loughton)"
-Ravenscourt Park,district,940GZZLURVP,"Westbound (Ealing Broadway, Richmond); Eastbound (Upminster)"
-Rayners Lane,metropolitan,940GZZLURYL,Westbound (Uxbridge)
-Rayners Lane,piccadilly,940GZZLURYL,None seen when this list was made
-Reading,elizabeth,910GRDNGSTN,None seen when this list was made
-Rectory Road,weaver,910GRCTRYRD,"Cheshunt, Enfield Town, London Liverpool Street"
-Redbridge,central,940GZZLURBG,"Outer rail (Ealing Broadway, White City); Inner rail (Hainault)"
-Regent's Park,bakerloo,940GZZLURGP,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park)"
-Richmond,district,940GZZLURMD,None seen when this list was made
+Pontoon Dock,dlr,940GZZDLPDK,"Bank, Stratford International; Woolwich Arsenal"
+Poplar,dlr,940GZZDLPOP,"Bank, Stratford, Tower Gateway; Beckton, Canary Wharf, Woolwich Arsenal"
+Preston Road,metropolitan,940GZZLUPRD,"Northbound (Amersham, Chesham, Uxbridge, Watford); Southbound (Aldgate)"
+Prince Regent,dlr,940GZZDLPRE,Tower Gateway; Beckton
+Pudding Mill Lane,dlr,940GZZDLPUD,Stratford; Canary Wharf
+Putney Bridge,district,940GZZLUPYB,"Westbound (Wimbledon); Eastbound (Edgware Road, Upminster)"
+Queen's Park,bakerloo,940GZZLUQPS,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Queen's Park,lioness,910GQPRK,Euston; Watford Junction
+Queens Road Peckham,windrush,910GPCKHMQD,"Dalston Junction, Highbury & Islington; Clapham Junction"
+Queensbury,jubilee,940GZZLUQBY,Northbound (Stanmore); Southbound (Stratford)
+Queensway,central,940GZZLUQWY,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Ravenscourt Park,district,940GZZLURVP,"Westbound (Ealing Broadway, Richmond); Eastbound (Edgware Road, Upminster)"
+Rayners Lane,metropolitan,940GZZLURYL,Westbound (Uxbridge); Eastbound (Aldgate)
+Rayners Lane,piccadilly,940GZZLURYL,Westbound? (Uxbridge); Eastbound? (Cockfosters)
+Reading,elizabeth,910GRDNGSTN,"Abbey Wood, Paddington"
+Rectory Road,weaver,910GRCTRYRD,"Liverpool Street; Cheshunt, Enfield Town"
+Redbridge,central,940GZZLURBG,"Outer rail (Ealing Broadway, West Ruislip); Inner rail (Hainault)"
+Regent's Park,bakerloo,940GZZLURGP,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Richmond,district,940GZZLURMD,"Eastbound? (Edgware Road, Upminster)"
 Richmond,mildmay,910GRICHMND,Stratford
-Rickmansworth,metropolitan,940GZZLURKW,Southbound (Aldgate); Northbound (Chesham)
-Roding Valley,central,940GZZLURVY,Inner rail (Woodford)
-Romford,elizabeth,910GROMFORD,Shenfield
+Rickmansworth,metropolitan,940GZZLURKW,"Northbound (Amersham, Chesham); Southbound (Aldgate)"
+Roding Valley,central,940GZZLURVY,Inner rail (West Ruislip); Outer rail (Hainault)
+Romford,elizabeth,910GROMFORD,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
 Romford,liberty,910GROMFORD,Upminster
-Rotherhithe,windrush,910GRTHERHI,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Royal Albert,dlr,940GZZDLRAL,"Beckton, Tower Gateway"
-Royal Oak,circle,940GZZLURYO,None seen when this list was made
-Royal Oak,hammersmith-city,940GZZLURYO,"Westbound (Hammersmith); Eastbound (Barking, Edgware Road)"
-Royal Victoria,dlr,940GZZDLRVC,"Beckton, Tower Gateway"
-Ruislip,metropolitan,940GZZLURSP,Westbound (Uxbridge)
-Ruislip,piccadilly,940GZZLURSP,None seen when this list was made
-Ruislip Gardens,central,940GZZLURSG,Westbound (West Ruislip)
-Ruislip Manor,metropolitan,940GZZLURSM,Westbound (Uxbridge)
-Ruislip Manor,piccadilly,940GZZLURSM,None seen when this list was made
-Russell Square,piccadilly,940GZZLURSQ,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Seven Kings,elizabeth,910GSVNKNGS,None seen when this list was made
+Rotherhithe,windrush,910GRTHERHI,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Royal Albert,dlr,940GZZDLRAL,Tower Gateway; Beckton
+Royal Oak,circle,940GZZLURYO,Westbound? (Hammersmith); Eastbound? (Edgware Road)
+Royal Oak,hammersmith-city,940GZZLURYO,Westbound (Hammersmith); Eastbound (Barking)
+Royal Victoria,dlr,940GZZDLRVC,Tower Gateway; Beckton
+Ruislip,metropolitan,940GZZLURSP,Westbound (Uxbridge); Eastbound (Aldgate)
+Ruislip,piccadilly,940GZZLURSP,Westbound? (Uxbridge); Eastbound? (Cockfosters)
+Ruislip Gardens,central,940GZZLURSG,"Westbound (West Ruislip); Eastbound (Epping, Hainault)"
+Ruislip Manor,metropolitan,940GZZLURSM,Westbound (Uxbridge); Eastbound (Aldgate)
+Ruislip Manor,piccadilly,940GZZLURSM,Westbound? (Uxbridge); Eastbound? (Cockfosters)
+Russell Square,piccadilly,940GZZLURSQ,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Seven Kings,elizabeth,910GSVNKNGS,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street"
 Seven Sisters,victoria,940GZZLUSVS,Southbound (Brixton); Northbound (Walthamstow Central)
-Seven Sisters,weaver,910GSEVNSIS,"Cheshunt, Enfield Town, London Liverpool Street"
-Shadwell,dlr,940GZZDLSHA,"Bank, Lewisham, Tower Gateway, Woolwich Arsenal"
-Shadwell,windrush,910GSHADWEL,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Shenfield,elizabeth,910GSHENFLD,Romford
-Shepherd's Bush,central,940GZZLUSBC,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Epping, Hainault, Loughton)"
-Shepherd's Bush Market,circle,940GZZLUSBM,Eastbound (Edgware Road)
+Seven Sisters,weaver,910GSEVNSIS,"Liverpool Street; Cheshunt, Enfield Town"
+Shadwell,dlr,940GZZDLSHA,"Bank, Tower Gateway; Beckton, Lewisham, Woolwich Arsenal"
+Shadwell,windrush,910GSHADWEL,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Shenfield,elizabeth,910GSHENFLD,"Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street, Romford"
+Shepherd's Bush,mildmay,910GSHPDSB,Stratford; Clapham Junction
+Shepherd's Bush (Central),central,940GZZLUSBC,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Shepherd's Bush Market,circle,940GZZLUSBM,Westbound (Hammersmith); Eastbound (Edgware Road)
 Shepherd's Bush Market,hammersmith-city,940GZZLUSBM,Westbound (Hammersmith); Eastbound (Barking)
-Shepherds Bush,mildmay,910GSHPDSB,"Clapham Junction, Stratford"
-Shoreditch High Street,windrush,910GSHRDHST,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Silver Street,weaver,910GSIVRST,"Cheshunt, Enfield Town, London Liverpool Street"
-Sloane Square,circle,940GZZLUSSQ,Westbound (Edgware Road); Eastbound (Hammersmith)
-Sloane Square,district,940GZZLUSSQ,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
-Slough,elizabeth,910GSLOUGH,None seen when this list was made
-Snaresbrook,central,940GZZLUSNB,"Westbound (West Ruislip); Eastbound (Epping, Loughton)"
-South Acton,mildmay,910GSACTON,"Richmond, Stratford"
+Shoreditch High Street,windrush,910GSHRDHST,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Silver Street,weaver,910GSIVRST,"Liverpool Street; Cheshunt, Enfield Town"
+Sloane Square,circle,940GZZLUSSQ,Eastbound (Hammersmith); Westbound (Edgware Road)
+Sloane Square,district,940GZZLUSSQ,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Slough,elizabeth,910GSLOUGH,"Abbey Wood, Paddington; Reading"
+Snaresbrook,central,940GZZLUSNB,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+South Acton,mildmay,910GSACTON,Stratford; Richmond
 South Ealing,piccadilly,940GZZLUSEA,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5); Eastbound (Cockfosters)"
-South Hampstead,lioness,910GSHMPSTD,"London Euston, Watford Junction"
-South Harrow,piccadilly,940GZZLUSHH,Westbound (Rayners Lane)
-South Kensington,circle,940GZZLUSKS,Westbound (Edgware Road); Eastbound (Hammersmith)
-South Kensington,district,940GZZLUSKS,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
-South Kensington,piccadilly,940GZZLUSKS,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
+South Hampstead,lioness,910GSHMPSTD,Euston; Watford Junction
+South Harrow,piccadilly,940GZZLUSHH,Westbound (Uxbridge); Eastbound (Cockfosters)
+South Kensington,circle,940GZZLUSKS,Eastbound (Hammersmith); Westbound (Edgware Road)
+South Kensington,district,940GZZLUSKS,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+South Kensington,piccadilly,940GZZLUSKS,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
 South Kenton,bakerloo,940GZZLUSKT,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
-South Kenton,lioness,910GSKENTON,"London Euston, Watford Junction"
-South Quay,dlr,940GZZDLSOQ,"Bank, Lewisham"
-South Ruislip,central,940GZZLUSRP,Westbound (West Ruislip)
-South Tottenham,suffragette,910GSTOTNHM,"Barking Riverside, Gospel Oak"
-South Wimbledon,northern,940GZZLUSWN,Southbound (Morden); Northbound (Edgware)
-South Woodford,central,940GZZLUSWF,"Westbound (West Ruislip); Eastbound (Epping, Loughton)"
-Southall,elizabeth,910GSTHALL,None seen when this list was made
-Southbury,weaver,910GSBURY,"Cheshunt, London Liverpool Street"
-Southfields,district,940GZZLUSFS,Westbound (Wimbledon)
-Southgate,piccadilly,940GZZLUSGT,Westbound (Rayners Lane); Eastbound (Cockfosters)
-Southwark,jubilee,940GZZLUSWK,"Westbound (Stanmore, Wembley Park, Willesden Green); Eastbound (Stratford)"
-St James Street,weaver,910GSTJMSST,"Chingford, London Liverpool Street"
-St. James's Park,circle,940GZZLUSJP,Westbound (Edgware Road); Eastbound (Hammersmith)
-St. James's Park,district,940GZZLUSJP,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
-St. John's Wood,jubilee,940GZZLUSJW,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
-St. Paul's,central,940GZZLUSPU,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Debden, Epping, Hainault, Loughton)"
-Stamford Brook,district,940GZZLUSFB,"Westbound (Ealing Broadway, Richmond); Eastbound (Upminster)"
-Stamford Hill,weaver,910GSTMFDHL,"Cheshunt, Enfield Town, London Liverpool Street"
+South Kenton,lioness,910GSKENTON,Euston; Watford Junction
+South Quay,dlr,940GZZDLSOQ,"Bank, Stratford; Lewisham"
+South Ruislip,central,940GZZLUSRP,"Westbound (West Ruislip); Eastbound (Epping, Hainault)"
+South Tottenham,suffragette,910GSTOTNHM,Gospel Oak; Barking Riverside
+South Wimbledon,northern,940GZZLUSWN,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+South Woodford,central,940GZZLUSWF,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Southall,elizabeth,910GSTHALL,"Abbey Wood, Paddington, Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Reading"
+Southbury,weaver,910GSBURY,Liverpool Street; Cheshunt
+Southfields,district,940GZZLUSFS,"Westbound (Wimbledon); Eastbound (Edgware Road, Upminster)"
+Southgate,piccadilly,940GZZLUSGT,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Southwark,jubilee,940GZZLUSWK,Westbound (Stanmore); Eastbound (Stratford)
+St James Street,weaver,910GSTJMSST,Liverpool Street; Chingford
+St. James's Park,circle,940GZZLUSJP,Eastbound (Hammersmith); Westbound (Edgware Road)
+St. James's Park,district,940GZZLUSJP,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+St. John's Wood,jubilee,940GZZLUSJW,Northbound (Stanmore); Southbound (Stratford)
+St. Paul's,central,940GZZLUSPU,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Stamford Brook,district,940GZZLUSFB,"Westbound (Ealing Broadway, Richmond); Eastbound (Edgware Road, Upminster)"
+Stamford Hill,weaver,910GSTMFDHL,"Liverpool Street; Cheshunt, Enfield Town"
 Stanmore,jubilee,940GZZLUSTM,Southbound (Stratford)
-Star Lane,dlr,940GZZDLSTL,"Stratford International, Woolwich Arsenal"
-Stepney Green,district,940GZZLUSGN,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
+Star Lane,dlr,940GZZDLSTL,Stratford International; Woolwich Arsenal
+Stepney Green,district,940GZZLUSGN,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Stepney Green,hammersmith-city,940GZZLUSGN,Westbound (Hammersmith); Eastbound (Barking)
 Stockwell,northern,940GZZLUSKW,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Stockwell,victoria,940GZZLUSKW,Southbound (Brixton); Northbound (Walthamstow Central)
-Stoke Newington,weaver,910GSTKNWNG,"Cheshunt, Enfield Town, London Liverpool Street"
+Stoke Newington,weaver,910GSTKNWNG,"Liverpool Street; Cheshunt, Enfield Town"
 Stonebridge Park,bakerloo,940GZZLUSGP,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
-Stonebridge Park,lioness,910GSTNBGPK,"London Euston, Watford Junction"
-Stratford,central,940GZZLUSTD,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Debden, Epping, Hainault, Loughton)"
-Stratford,dlr,940GZZDLSTD,"Canary Wharf, Stratford International, Woolwich Arsenal"
-Stratford,elizabeth,910GSTFD,Paddington
+Stonebridge Park,lioness,910GSTNBGPK,Euston; Watford Junction
+Stratford,central,940GZZLUSTD,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Stratford,dlr,940GZZDLSTD,"Stratford International; Canary Wharf, Woolwich Arsenal"
+Stratford,elizabeth,910GSTFD,"Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Liverpool Street, Paddington"
 Stratford,jubilee,940GZZLUSTD,Westbound (Stanmore)
 Stratford,mildmay,910GSTFD,"Clapham Junction, Richmond"
-Stratford High Street,dlr,940GZZDLSHS,"Stratford International, Woolwich Arsenal"
+Stratford High Street,dlr,940GZZDLSHS,Stratford International; Woolwich Arsenal
 Stratford International,dlr,940GZZDLSIT,Woolwich Arsenal
-Sudbury Hill,piccadilly,940GZZLUSUH,Westbound (Rayners Lane)
-Sudbury Town,piccadilly,940GZZLUSUT,Westbound (Rayners Lane); Eastbound (Cockfosters)
-Surrey Quays,windrush,910GSURREYQ,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Swiss Cottage,jubilee,940GZZLUSWC,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
-Sydenham,windrush,910GSYDENHM,"Crystal Palace, Highbury & Islington, West Croydon"
-Taplow,elizabeth,910GTAPLOW,None seen when this list was made
-Temple,circle,940GZZLUTMP,Westbound (Edgware Road); Eastbound (Hammersmith)
-Temple,district,940GZZLUTMP,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Tower Hill, Upminster)"
-Theobalds Grove,weaver,910GTHBLDSG,"Cheshunt, London Liverpool Street"
-Theydon Bois,central,940GZZLUTHB,Eastbound (Epping)
+Sudbury Hill,piccadilly,940GZZLUSUH,Westbound (Uxbridge); Eastbound (Cockfosters)
+Sudbury Town,piccadilly,940GZZLUSUT,Westbound (Uxbridge); Eastbound (Cockfosters)
+Surrey Quays,windrush,910GSURREYQ,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Swiss Cottage,jubilee,940GZZLUSWC,Northbound (Stanmore); Southbound (Stratford)
+Sydenham,windrush,910GSYDENHM,"Highbury & Islington; Crystal Palace, West Croydon"
+Taplow,elizabeth,910GTAPLOW,"Abbey Wood, Paddington; Reading"
+Temple,circle,940GZZLUTMP,Eastbound (Hammersmith); Westbound (Edgware Road)
+Temple,district,940GZZLUTMP,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Theobalds Grove,weaver,910GTHBLDSG,Liverpool Street; Cheshunt
+Theydon Bois,central,940GZZLUTHB,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping)"
 Tooting Bec,northern,940GZZLUTBC,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
-Tooting Broadway,northern,940GZZLUTBY,"Southbound (Morden); Northbound (Edgware, Mill Hill East)"
-Tottenham Court Road,central,940GZZLUTCR,"Westbound (Ealing Broadway, North Acton, West Ruislip, White City); Eastbound (Debden, Epping, Hainault, Loughton)"
-Tottenham Court Road,elizabeth,910GTOTCTRD,"Platform B (Paddington); Platform A (Abbey Wood, Stratford)"
-Tottenham Court Road,northern,940GZZLUTCR,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Tooting Broadway,northern,940GZZLUTBY,"Southbound (Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Tottenham Court Road,central,940GZZLUTCR,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Tottenham Court Road,elizabeth,910GTOTCTRD,"Platform A (Abbey Wood, Shenfield, Stratford); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
+Tottenham Court Road,northern,940GZZLUTCR,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Tottenham Hale,victoria,940GZZLUTMH,Southbound (Brixton); Northbound (Walthamstow Central)
 Totteridge & Whetstone,northern,940GZZLUTAW,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet)"
 Tower Gateway,dlr,940GZZDLTWG,Beckton
-Tower Hill,circle,940GZZLUTWH,Westbound (Edgware Road); Eastbound (Hammersmith)
-Tower Hill,district,940GZZLUTWH,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
+Tower Hill,circle,940GZZLUTWH,Eastbound (Hammersmith); Westbound (Edgware Road)
+Tower Hill,district,940GZZLUTWH,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Tufnell Park,northern,940GZZLUTFP,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet, Mill Hill East)"
-Turkey Street,weaver,910GTURKYST,"Cheshunt, London Liverpool Street"
-Turnham Green,district,940GZZLUTNG,"Westbound (Ealing Broadway, Richmond); Eastbound (Upminster)"
-Turnham Green,piccadilly,940GZZLUTNG,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Turnpike Lane,piccadilly,940GZZLUTPN,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Twyford,elizabeth,910GTWYFORD,None seen when this list was made
-Upminster,district,940GZZLUUPM,Westbound (Ealing Broadway)
+Turkey Street,weaver,910GTURKYST,Liverpool Street; Cheshunt
+Turnham Green,district,940GZZLUTNG,"Westbound (Ealing Broadway, Richmond); Eastbound (Edgware Road, Upminster)"
+Turnham Green,piccadilly,940GZZLUTNG,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Turnpike Lane,piccadilly,940GZZLUTPN,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Twyford,elizabeth,910GTWYFORD,"Abbey Wood, Paddington; Reading"
+Upminster,district,940GZZLUUPM,"Westbound (Ealing Broadway, Richmond, Wimbledon)"
 Upminster,liberty,910GUPMNSTR,Romford
-Upminster Bridge,district,940GZZLUUPB,Eastbound (Upminster)
-Upney,district,940GZZLUUPY,Westbound (Richmond); Eastbound (Upminster)
-Upper Holloway,suffragette,910GUPRHLWY,"Barking Riverside, Gospel Oak"
-Upton Park,district,940GZZLUUPK,"Westbound (Ealing Broadway, Richmond); Eastbound (Barking, Upminster)"
+Upminster Bridge,district,940GZZLUUPB,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Upney,district,940GZZLUUPY,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Upper Holloway,suffragette,910GUPRHLWY,Gospel Oak; Barking Riverside
+Upton Park,district,940GZZLUUPK,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Upton Park,hammersmith-city,940GZZLUUPK,Westbound (Hammersmith); Eastbound (Barking)
-Uxbridge,metropolitan,940GZZLUUXB,None seen when this list was made
-Uxbridge,piccadilly,940GZZLUUXB,None seen when this list was made
+Uxbridge,metropolitan,940GZZLUUXB,Southbound? (Aldgate)
+Uxbridge,piccadilly,940GZZLUUXB,Eastbound? (Cockfosters)
 Vauxhall,victoria,940GZZLUVXL,Southbound (Brixton); Northbound (Walthamstow Central)
-Victoria,circle,940GZZLUVIC,Westbound (Edgware Road); Eastbound (Hammersmith)
-Victoria,district,940GZZLUVIC,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
+Victoria,circle,940GZZLUVIC,Eastbound (Hammersmith); Westbound (Edgware Road)
+Victoria,district,940GZZLUVIC,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
 Victoria,victoria,940GZZLUVIC,Southbound (Brixton); Northbound (Walthamstow Central)
 Walthamstow Central,victoria,940GZZLUWWL,Southbound (Brixton)
-Walthamstow Central,weaver,910GWLTWCEN,"Chingford, London Liverpool Street"
-Walthamstow Queens Road,suffragette,910GWLTHQRD,"Barking Riverside, Gospel Oak"
-Wandsworth Road,windrush,910GWNDSWRD,"Clapham Junction, Dalston Junction"
-Wanstead,central,940GZZLUWSD,"Outer rail (Ealing Broadway, White City); Inner rail (Hainault)"
-Wanstead Park,suffragette,910GWNSTDPK,"Barking Riverside, Gospel Oak"
-Wapping,windrush,910GWAPPING,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Warren Street,northern,940GZZLUWRR,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Walthamstow Central,weaver,910GWLTWCEN,Liverpool Street; Chingford
+Walthamstow Queens Road,suffragette,910GWLTHQRD,Gospel Oak; Barking Riverside
+Wandsworth Road,windrush,910GWNDSWRD,"Dalston Junction, Highbury & Islington; Clapham Junction"
+Wanstead,central,940GZZLUWSD,"Outer rail (Ealing Broadway, West Ruislip); Inner rail (Hainault)"
+Wanstead Park,suffragette,910GWNSTDPK,Gospel Oak; Barking Riverside
+Wapping,windrush,910GWAPPING,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Warren Street,northern,940GZZLUWRR,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
 Warren Street,victoria,940GZZLUWRR,Southbound (Brixton); Northbound (Walthamstow Central)
-Warwick Avenue,bakerloo,940GZZLUWKA,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Queen's Park, Stonebridge Park)"
-Waterloo,bakerloo,940GZZLUWLO,Southbound (Elephant & Castle)
-Waterloo,jubilee,940GZZLUWLO,"Westbound (Stanmore, Wembley Park, Willesden Green); Eastbound (Stratford)"
-Waterloo,northern,940GZZLUWLO,"Southbound (Battersea Power Station, Kennington, Morden); Northbound (High Barnet, Mill Hill East)"
-Waterloo,waterloo-city,940GZZLUWLO,None seen when this list was made
-Watford,metropolitan,940GZZLUWAF,None seen when this list was made
-Watford High Street,lioness,910GWATFDHS,"London Euston, Watford Junction"
-Watford Junction,lioness,910GWATFJDC,London Euston
+Warwick Avenue,bakerloo,940GZZLUWKA,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Waterloo,bakerloo,940GZZLUWLO,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Waterloo,jubilee,940GZZLUWLO,Westbound (Stanmore); Eastbound (Stratford)
+Waterloo,northern,940GZZLUWLO,"Southbound (Battersea Power Station, Morden); Northbound (Edgware, High Barnet, Mill Hill East)"
+Waterloo,waterloo-city,940GZZLUWLO,Bank
+Watford,metropolitan,940GZZLUWAF,Southbound? (Aldgate)
+Watford High Street,lioness,910GWATFDHS,Euston; Watford Junction
+Watford Junction,lioness,910GWATFJDC,Euston
 Wembley Central,bakerloo,940GZZLUWYC,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
-Wembley Central,lioness,910GWMBY,"London Euston, Watford Junction"
-Wembley Park,jubilee,940GZZLUWYP,Southbound (Stratford); Northbound (Stanmore)
-Wembley Park,metropolitan,940GZZLUWYP,"Southbound (Aldgate, Baker Street); Northbound (Uxbridge, Watford)"
-West Acton,central,940GZZLUWTA,Westbound (Ealing Broadway)
-West Brompton,district,940GZZLUWBN,"Westbound (Wimbledon); Eastbound (Edgware Road, Tower Hill)"
-West Brompton,mildmay,910GWBRMPTN,"Clapham Junction, Stratford"
+Wembley Central,lioness,910GWMBY,Euston; Watford Junction
+Wembley Park,jubilee,940GZZLUWYP,Northbound (Stanmore); Southbound (Stratford)
+Wembley Park,metropolitan,940GZZLUWYP,"Northbound (Amersham, Chesham, Uxbridge, Watford); Southbound (Aldgate)"
+West Acton,central,940GZZLUWTA,"Westbound (Ealing Broadway); Eastbound (Epping, Hainault)"
+West Brompton,district,940GZZLUWBN,"Westbound (Wimbledon); Eastbound (Edgware Road, Upminster)"
+West Brompton,mildmay,910GWBRMPTN,Stratford; Clapham Junction
 West Croydon,windrush,910GWCROYDN,Highbury & Islington
-West Drayton,elizabeth,910GWDRYTON,None seen when this list was made
-West Ealing,elizabeth,910GWEALING,None seen when this list was made
+West Drayton,elizabeth,910GWDRYTON,"Abbey Wood, Paddington; Reading"
+West Ealing,elizabeth,910GWEALING,"Abbey Wood, Paddington, Shenfield; Heathrow Terminal 4, Heathrow Terminal 5, Reading"
 West Finchley,northern,940GZZLUWFN,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet)"
-West Ham,district,940GZZLUWHM,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
-West Ham,dlr,940GZZDLWHM,"Stratford International, Woolwich Arsenal"
+West Ham,district,940GZZLUWHM,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+West Ham,dlr,940GZZDLWHM,Stratford International; Woolwich Arsenal
 West Ham,hammersmith-city,940GZZLUWHM,Westbound (Hammersmith); Eastbound (Barking)
-West Ham,jubilee,940GZZLUWHM,Westbound (Wembley Park); Eastbound (Stratford)
-West Hampstead,jubilee,940GZZLUWHP,"Southbound (Stratford); Northbound (Stanmore, Wembley Park, Willesden Green)"
-West Hampstead,mildmay,910GWHMDSTD,"Clapham Junction, Richmond, Stratford"
-West Harrow,metropolitan,940GZZLUWHW,Northbound (Uxbridge)
-West India Quay,dlr,940GZZDLWIQ,"Bank, Canary Wharf, Stratford"
-West Kensington,district,940GZZLUWKN,Westbound (Ealing Broadway); Eastbound (Upminster)
-West Ruislip,central,940GZZLUWRP,Eastbound (Epping)
-West Silvertown,dlr,940GZZDLWSV,"Bank, Stratford International, Woolwich Arsenal"
-Westbourne Park,circle,940GZZLUWSP,Eastbound (Edgware Road)
+West Ham,jubilee,940GZZLUWHM,Westbound (Stanmore); Eastbound (Stratford)
+West Hampstead,jubilee,940GZZLUWHP,Northbound (Stanmore); Southbound (Stratford)
+West Hampstead,mildmay,910GWHMDSTD,"Stratford; Clapham Junction, Richmond"
+West Harrow,metropolitan,940GZZLUWHW,Northbound (Uxbridge); Southbound (Aldgate)
+West India Quay,dlr,940GZZDLWIQ,"Bank, Stratford; Canary Wharf"
+West Kensington,district,940GZZLUWKN,"Westbound (Ealing Broadway, Richmond); Eastbound (Edgware Road, Upminster)"
+West Ruislip,central,940GZZLUWRP,"Eastbound (Epping, Hainault)"
+West Silvertown,dlr,940GZZDLWSV,"Bank, Stratford International; Woolwich Arsenal"
+Westbourne Park,circle,940GZZLUWSP,Westbound (Hammersmith); Eastbound (Edgware Road)
 Westbourne Park,hammersmith-city,940GZZLUWSP,Westbound (Hammersmith); Eastbound (Barking)
-Westferry,dlr,940GZZDLWFE,"Bank, Beckton, Lewisham, Tower Gateway, Woolwich Arsenal"
-Westminster,circle,940GZZLUWSM,Westbound (Edgware Road); Eastbound (Hammersmith)
-Westminster,district,940GZZLUWSM,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
-Westminster,jubilee,940GZZLUWSM,"Westbound (Stanmore, Wembley Park, Willesden Green); Eastbound (Stratford)"
-White City,central,940GZZLUWCY,"Westbound (Ealing Broadway, North Acton, West Ruislip); Eastbound (Epping, Hainault, Loughton)"
-White Hart Lane,weaver,910GWHHRTLA,"Cheshunt, Enfield Town, London Liverpool Street"
-Whitechapel,district,940GZZLUWPL,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Barking, Upminster)"
-Whitechapel,elizabeth,910GWCHAPXR,"Platform B (Paddington); Platform A (Abbey Wood, Stratford)"
+Westferry,dlr,940GZZDLWFE,"Bank, Tower Gateway; Beckton, Lewisham, Woolwich Arsenal"
+Westminster,circle,940GZZLUWSM,Eastbound (Hammersmith); Westbound (Edgware Road)
+Westminster,district,940GZZLUWSM,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Westminster,jubilee,940GZZLUWSM,Westbound (Stanmore); Eastbound (Stratford)
+White City,central,940GZZLUWCY,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+White Hart Lane,weaver,910GWHHRTLA,"Liverpool Street; Cheshunt, Enfield Town"
+Whitechapel,district,940GZZLUWPL,"Westbound (Ealing Broadway, Richmond, Wimbledon); Eastbound (Upminster)"
+Whitechapel,elizabeth,910GWCHAPXR,"Platform A (Abbey Wood, Shenfield, Stratford); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
 Whitechapel,hammersmith-city,940GZZLUWPL,Westbound (Hammersmith); Eastbound (Barking)
-Whitechapel,windrush,910GWCHAPEL,"Clapham Junction, Crystal Palace, Dalston Junction, Highbury & Islington, New Cross ELL, West Croydon"
-Willesden Green,jubilee,940GZZLUWIG,"Southbound (Stratford); Northbound (Stanmore, Wembley Park)"
-Willesden Green,metropolitan,940GZZLUWIG,"Southbound (Aldgate, Baker Street)"
-Willesden Junction,bakerloo,940GZZLUWJN,"Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone, Stonebridge Park)"
-Willesden Junction,lioness,910GWLSDJHL,"London Euston, Watford Junction"
-Willesden Junction,mildmay,910GWLSDJHL,"Clapham Junction, Richmond, Stratford"
-Wimbledon,district,940GZZLUWIM,None seen when this list was made
-Wimbledon Park,district,940GZZLUWIP,Westbound (Wimbledon)
-Wood Green,piccadilly,940GZZLUWOG,"Westbound (Heathrow Terminal 5, Rayners Lane); Eastbound (Arnos Grove, Cockfosters)"
-Wood Lane,circle,940GZZLUWLA,Eastbound (Edgware Road)
+Whitechapel,windrush,910GWCHAPEL,"Dalston Junction, Highbury & Islington; Clapham Junction, Crystal Palace, New Cross, West Croydon"
+Willesden Green,jubilee,940GZZLUWIG,Northbound (Stanmore); Southbound (Stratford)
+Willesden Green,metropolitan,940GZZLUWIG,Southbound (Aldgate)
+Willesden Junction,bakerloo,940GZZLUWJN,Southbound (Elephant & Castle); Northbound (Harrow & Wealdstone)
+Willesden Junction,lioness,910GWLSDJHL,Euston; Watford Junction
+Willesden Junction,mildmay,910GWLSDJHL,"Stratford; Clapham Junction, Richmond"
+Wimbledon,district,940GZZLUWIM,"Eastbound? (Edgware Road, Upminster)"
+Wimbledon Park,district,940GZZLUWIP,"Westbound (Wimbledon); Eastbound (Edgware Road, Upminster)"
+Wood Green,piccadilly,940GZZLUWOG,"Westbound (Heathrow Terminal 4, Heathrow Terminal 5, Uxbridge); Eastbound (Cockfosters)"
+Wood Lane,circle,940GZZLUWLA,Westbound (Hammersmith); Eastbound (Edgware Road)
 Wood Lane,hammersmith-city,940GZZLUWLA,Westbound (Hammersmith); Eastbound (Barking)
-Wood Street,weaver,910GWDST,"Chingford, London Liverpool Street"
-Woodford,central,940GZZLUWOF,"Westbound (West Ruislip); Eastbound (Epping, Loughton)"
-Woodgrange Park,suffragette,910GWDGRNPK,"Barking Riverside, Gospel Oak"
+Wood Street,weaver,910GWDST,Liverpool Street; Chingford
+Woodford,central,940GZZLUWOF,"Westbound (Ealing Broadway, West Ruislip); Eastbound (Epping, Hainault)"
+Woodgrange Park,suffragette,910GWDGRNPK,Gospel Oak; Barking Riverside
 Woodside Park,northern,940GZZLUWOP,"Southbound (Battersea Power Station, Morden); Northbound (High Barnet)"
-Woolwich,elizabeth,910GWOLWXR,Platform B (Paddington); Platform A (Abbey Wood)
+Woolwich,elizabeth,910GWOLWXR,"Platform A (Abbey Wood); Platform B (Heathrow Terminal 4, Heathrow Terminal 5, Paddington, Reading)"
 Woolwich Arsenal,dlr,940GZZDLWLA,"Bank, Stratford International"

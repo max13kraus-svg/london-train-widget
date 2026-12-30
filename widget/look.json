@@ -1,8 +1,8 @@
 {
   "level": 3,
   "use": "personal",
-  "core": "the next two trains from one station in one direction: a live countdown and the time each one leaves",
-  "asked": "medium only: deep navy ground, light blue uppercase label, big red numbers, pale text",
+  "core": "the next three trains from one station in one direction: a live countdown and the time each one leaves",
+  "asked": "medium is the main size: deep navy ground, light blue uppercase label, big red numbers, pale text",
   "ownLook": true,
   "theme": false,
   "build": "flight",

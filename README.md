@@ -36,16 +36,17 @@ const TO = "Stratford";
 const STATION = "940GZZLUWLO";
 const LINE = "jubilee";
 const DIRECTION = ["Eastbound"];
+const LINE_ENDS_HERE = false;
 const THEME = "Station board";
 ```
 
-Find your station in [stations.csv](stations.csv), which has a search box on GitHub, and copy its `station_id` and `line_id`. For `DIRECTION`, pick from its `direction_words`: a train is shown if its platform or its destination has any of the words you list. The Overground and DLR rarely say "northbound", so there you list destinations, such as `["Clapham Junction", "Richmond"]`.
+Find your station in [stations.csv](stations.csv), which has a search box on GitHub, and copy its `station_id` and `line_id`. For `DIRECTION`, pick from its `direction_words`, which has the two directions with a semicolon between them: a train is shown if its platform or its destination has any of the words you list. The Overground and DLR rarely say "northbound", so there you list destinations, such as `["Clapham Junction", "Richmond"]`. At the last station of a Tube line, set `LINE_ENDS_HERE` to `true`.
 
 ## Is it the leaving time?
 
 On the Elizabeth line and Overground, yes. The time in each row is when TfL expects the train to leave your station.
 
-For the Tube and DLR, TfL only predicts when the train reaches your platform, so that is the time you see. The train leaves shortly after, once the doors have closed.
+For the Tube and DLR, TfL only predicts when the train reaches your platform, so that is the time you see. The train leaves shortly after, once the doors have closed. At the end of a line it can wait a few minutes before going back out.
 
 ## Late, delayed and cancelled trains
 
@@ -70,11 +71,14 @@ I had Claude log TfL's predictions for 26 minutes on 30 December 2026 and compar
 
 The Tube figures cover 58 to 138 trains at four stations. The Elizabeth line ones cover only 5 to 10 trains, so treat them as a rough guide. I didn't stand on a platform with a stopwatch: this shows how much TfL's own estimate moves.
 
+When trains are close together, the countdown reads "5:29" and can sit at 0:00 for up to 5 minutes after a train has gone, until iOS redraws the widget.
+
 What matters more is how old the data is. The countdown ticks live, but iOS only lets a widget fetch new times every 15 to 60 minutes. A delay announced since then won't show until you tap refresh.
 
 ## What it can't do
 
 - **National Rail** (South Western Railway, Thameslink and so on). TfL doesn't carry those times. National Rail's own live feed needs a personal key, and a key can't be kept safely inside a widget you share.
+- **New Cross.** TfL publishes no live trains for it.
 - **Trams.** TfL's feed had no live predictions for them when I checked.
 - Alerts. A widget can't send notifications.
 

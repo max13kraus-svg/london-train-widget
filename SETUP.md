@@ -23,7 +23,7 @@ If either is missing, say so in one or two sentences and stop. Tell them to upda
 
 Tell them this, in your own words and about this length:
 
-> This makes a widget for your iPhone Home Screen. It shows the next three trains from your station, in the direction you travel, like a station board: the time, a live countdown, and whether a train is delayed or cancelled.
+> This makes a widget for your iPhone Home Screen. It shows the next three trains from your station, in the direction you travel, like a station board: the time, a live countdown, and whether a train is delayed or cancelled (on the Elizabeth line and Overground).
 >
 > To use it, glance at it when you're getting ready and tap the refresh arrow just before you leave. Your iPhone only fetches new times by itself every 15 to 60 minutes, so the tap matters.
 >
@@ -35,14 +35,16 @@ Then ask the first question in the same message.
 
 Ask which station they travel from. Then look it up in [stations.csv](stations.csv), which has one row for each station and line: `station,line_id,station_id,direction_words`.
 
-- Match loosely: "Kings Cross" is "King's Cross St. Pancras". If several stations fit, ask which one.
+- Match loosely: "Kings Cross" is "King's Cross St. Pancras". If several stations fit, ask which one, and never swap one for another with a similar name.
 - If the station has more than one line, ask which line they take. Use the names people know, such as "Hammersmith & City", not the IDs.
 - If they take any train on lines that share a platform, such as Circle and Hammersmith & City, you can join the IDs with a comma: `"circle,hammersmith-city"`. Both rows must have the same `station_id`. Don't mix the Elizabeth line or Overground with Tube lines.
+- New Cross isn't available, because TfL publishes no live trains for it. New Cross Gate is a different station nearby, so offer it only as an alternative.
+- If a name has two rows for the same line, such as Paddington and Paddington (main station), use the one whose live reply in step 7 has their trains.
 - The widget covers the Tube, DLR, London Overground and Elizabeth line. It can't do National Rail (South Western Railway, Thameslink and so on), trams or buses. If they ask for one of those, say so and ask for another station.
 
 ## Step 4: Which direction?
 
-Offer the directions from that row's `direction_words`, with a few destinations so that they are easy to recognise. For example: "Eastbound (towards Stratford) or westbound (towards Stanmore)?"
+`direction_words` holds the two directions, separated by a semicolon, with where the trains end on a normal day. A station at the end of a line has one. Offer them with a few destinations so that they are easy to recognise. For example: "Eastbound (towards Stratford) or westbound (towards Stanmore)?"
 
 Then set `DIRECTION`, a list of words. A train is shown if its platform or its destination has any of them.
 
@@ -50,9 +52,10 @@ Then set `DIRECTION`, a list of words. A train is shown if its platform or its d
 - **Tube:** otherwise one word, such as `["Eastbound"]`.
 - **DLR and Overground:** the destinations on their side of the station, such as `["Clapham Junction", "Richmond"]`. Never use a platform number here, because TfL often leaves it out.
 - **Elizabeth line:** the platform if the row has one, plus the destinations on that side, such as `["Platform B", "Paddington", "Heathrow", "Reading", "Maidenhead"]`.
-- **Row says "None seen":** no train was running onwards when the list was made. Work out the destinations from the line's route and check them in step 7.
+- **A word with a "?"**, such as "Eastbound?", hasn't been confirmed. Check it against the live platforms in step 7.
+- **A Tube station where the line ends**, such as Brixton (its row has only one direction): set `LINE_ENDS_HERE` to `true` and `DIRECTION` to `[]`. The board then shows when each train comes in before it goes back out, so tell them that. Leave it `false` everywhere else, or trains that stop short there would show up as ones they can catch.
 
-The list was made on a day with engineering works, so a row can miss some destinations. Add ones you know the line serves in that direction.
+Some trains stop short of the end of the line. Those still match a direction word such as "Eastbound". If you filter by destination, add the short ones that pass their stop when you see them in step 7.
 
 Next, suggest what the title should say after the arrow, such as "King's Cross → Brixton" or "Canary Wharf → Central London". Keep the two names to about 30 characters together. They can change it in step 7.
 
@@ -95,8 +98,12 @@ Tell them that they can add to the widget, and that it's fine to say no. Give tw
 
 Ask only what you need for the extra they choose. How to build the common ones:
 
-- **Walking time.** Ask how many minutes it takes from their door to the platform. Count down to the leaving time minus the walk, and leave out trains they can no longer reach. Keep the train's own time in the row, and make the wording clear, such as "leave in", so that nobody mistakes it for the train's countdown. Use the same shifted time for the redraws in `timeline`.
-- **The trip back.** Ask for the other station and direction, and whether it should switch by the time of day (such as after 1 pm) or with a button. Load both trips each time, so that switching is instant, and change the title and line name with it. For a switch by time, add a redraw at that time.
+- **Walking time.** Ask how many minutes it takes from their door to the platform. For trains that are running, count down to the leaving time minus the walk, and leave out the ones they can no longer reach. Do the same in every size, on the Lock Screen and in `redrawTimes`. Keep the train's own time in the row and make the wording clear, such as "leave in", so that nobody mistakes it for the train's countdown. Cancelled and delayed trains keep their normal time and go when it has passed.
+- **The trip back.** Ask for the other station, line and direction, and whether it should switch with a button or by the time of day. For the time of day, ask when it switches and when it goes back to the first trip, such as 2 pm and 4 am. Use London time.
+  - Give each trip its own settings, web address and saved trains, because one can be a Tube line and the other the Elizabeth line. Load both every time, so that switching is instant.
+  - Choose the trip from `ctx.now`, and change the title, line name and every size with it.
+  - Put the switch times into `redrawTimes` with the trains, still 5 minutes apart. A switch can then come up to 5 minutes late, so tell them.
+  - If they also want walking time, ask how long the walk is at the other end.
 - **Anything else** is fine if a widget can do it. It can't send notifications, make sounds or follow their location all the time. iOS fetches new times every 15 to 60 minutes and redraws at least 5 minutes apart. If something isn't possible, say so and suggest the nearest thing that is.
 
 Keep the three rows readable: the medium size has no spare line. Never ask for or store a password or an API key. If an extra needs another website, tell them which one before you add it.
@@ -108,7 +115,7 @@ Fetch the live trains for their choices. No key is needed.
 - Elizabeth line and Overground: `https://api.tfl.gov.uk/StopPoint/STATION_ID/ArrivalDepartures?lineIds=LINE_ID`
 - Tube and DLR: `https://api.tfl.gov.uk/Line/LINE_ID/Arrivals/STATION_ID`
 
-Make sure that `DIRECTION` keeps the trains they want and none going the other way. If nothing matches, look at the platforms and destinations in the reply and correct it. If TfL lists no trains at all (at night, or during a closure), tell them, and carry on if they are happy to.
+Make sure that `DIRECTION` keeps the trains they want and none going the other way. If nothing matches, check the station, the line and the spelling against the platforms and destinations in the reply. If trains are listed but none of them go where they need, say so and keep the filter. Never add a whole platform or direction just to get a match, because it would show trains that don't go to their stop. If TfL lists no trains at all (at night, or during a closure), tell them, and carry on if they are happy to.
 
 Then sum up in one or two lines, with any extras and the next train as proof, and wait for a yes:
 
@@ -118,7 +125,7 @@ Then sum up in one or two lines, with any extras and the next train as proof, an
 
 1. Load the iPhone widget builder skill and make **one new widget**.
 2. Copy [widget/widget.js](widget/widget.js), [widget/widget.json](widget/widget.json) and [widget/look.json](widget/look.json) into its folder. The design is finished, so use them in place of a design of your own, and add no settings.
-3. In `widget.js`, change the `EDIT THIS PART` block: `FROM`, `TO`, `STATION`, `LINE`, `DIRECTION` and `THEME`. Leave the rest alone, apart from their own theme and any extras from step 6.
+3. In `widget.js`, change the `EDIT THIS PART` block: `FROM`, `TO`, `STATION`, `LINE`, `DIRECTION`, `LINE_ENDS_HERE` and `THEME`. Leave the rest alone, apart from their own theme and any extras from step 6.
 4. In `widget.json`, change only `name`, to the station and "Trains", such as "Bank Trains".
 5. For the checker's sample replies, use the live reply from step 7. With an extra, also try the cases it changes, such as a train they can't reach in time.
 6. Run the skill's checker. Beyond that, change code only if it refuses to go on, and then as little as you can. Notes that start with `design(` can stay.
@@ -131,7 +138,7 @@ You can't place a widget for them, so give them these steps along with the link 
 1. Open this chat, or the widget's link, in the Claude app on your iPhone. Tap **Review** or **Allow** if it shows. The widget only contacts api.tfl.gov.uk, for the train times.
 2. Touch and hold your Home Screen, then tap **Edit > Add Widget > Claude**.
 3. Swipe to **Widgets**, choose the medium (wide) size and tap **Add Widget**.
-4. If it shows a different widget, touch and hold it, tap **Edit Widget** and pick the new one.
+4. If it says **Choose**, tap it and pick the new widget. If it shows a different one, touch and hold it, tap **Edit Widget** and pick the new one.
 
 Ask them to tell you when it's there, and help if it isn't.
 

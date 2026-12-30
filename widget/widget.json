@@ -1,6 +1,6 @@
 {"harness": "1.1", 
   "name": "London Train Countdown",
-  "prompt": "A countdown to the next two trains leaving one London station in one direction, with the time each one leaves. The station, line and direction are set at the top of widget.js",
+  "prompt": "A countdown to the next three trains leaving one London station in one direction, with the time each one leaves. The station, line and direction are set at the top of widget.js",
   "look": {
     "level": 3,
     "style": "Departure board",
