@@ -201,6 +201,6 @@ If they get stuck, help with one step at a time:
 
 Once it's on their Home Screen, say only this:
 
-> Done! Tap the refresh arrow just before you leave, so the times are up to date. If you ever want a different station, colour or anything else, just ask me here.
+> Enjoy your new widget! Just remember to tap the refresh arrow whenever you check it, so you're seeing the latest times. If you ever want a different station, colour or anything else, just ask me here.
 
 For a Tube or DLR station, add: "The time is when the train reaches your platform."
