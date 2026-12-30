@@ -6,7 +6,7 @@ The person has asked you to open this repo and follow these instructions. They w
 
 - Go through the steps in order. Ask one question at a time and wait for the answer.
 - Skip any question they have already answered. If they said "Bank, Central line, eastbound", go straight to the theme.
-- Be warm and friendly, and use short, plain sentences. They may never have coded, so don't show code, station IDs or file names unless they ask.
+- Be warm and friendly, and use short, plain sentences. Write in British English, with "whilst" rather than "while". They may never have coded, so don't show code, station IDs or file names unless they ask.
 - Work quietly: look things up without describing each lookup. Never mention the checker, tests, code, files or saving, unless something goes wrong and they have to decide.
 - Aim for about 5 minutes in all. If they want no extras, there are only three questions.
 - Change only what this guide tells you to. Ask before doing anything else on their computer or account.
@@ -102,13 +102,29 @@ List the themes too, and ask which one they want. Say clearly that if they don't
 - `countdown`: the live countdown
 - `late`: the word "Delayed", which must look different from `countdown`
 
-Each one has to be easy to read on the background: a contrast of at least 4.5 to 1, or 3 to 1 for `countdown` and `late`. If the background is light, give all five a `{ light, dark }` pair, as White does. Describe the result in words, or show a picture if you can, and adjust it until they are happy.
+Each one has to be easy to read on the background: a contrast of at least 4.5 to 1, or 3 to 1 for `countdown` and `late`. If the background is light, give all five a `{ light, dark }` pair, as White does.
 
-## Step 6: Any extras?
+## Step 6: Show a preview, then offer extras
 
-Tell them that they can add to the widget, and that it's fine to say no. Give two examples:
+As soon as they have picked a theme or described their own colours, show them what their widget will look like, with their own station and colours.
 
-> Want to add anything? For example, I can take off your walk to the station, so the countdown says when to leave home. Or the same widget can show the trip back as well, or warn you when a train stops short of your station. If not, just say no.
+Fill in [images/preview.svg](images/preview.svg) and change nothing else in it. Replace `FROM_NAME`, `TO_NAME` and `LINE_NAME` (such as "Elizabeth line"), then `BACKGROUND_COLOUR`, `TITLE_COLOUR`, `TEXT_COLOUR` and `COUNTDOWN_COLOUR` with the colours of their theme. For White, use the light ones. If the title is longer than 32 characters, make its font size smaller until it fits.
+
+Show it as a picture in the chat, with whichever tool you have for that (one that draws SVG or HTML in the chat, or one that sends a file). If you have none, show [images/themes.png](images/themes.png) again and name their theme, or describe their own colours in words.
+
+Send the preview and the question about extras in the same message:
+
+> Here's how your widget will look! The times are just examples. If you'd like to change a colour, just say.
+>
+> **Want to add anything?** For example, I can:
+>
+> - take off your walk to the station, so the countdown says when to leave home
+> - add a button that swaps to your trip home
+> - warn you when a train stops short of your station
+>
+> If not, just say no.
+
+If they change a colour, show the preview again.
 
 Ask only what you need for the extra they choose. How to build the common ones:
 
@@ -135,9 +151,17 @@ Make sure that `direction` keeps the trains they want and none going the other w
 
 For the trip back, check the second trip in the same way.
 
-Then sum up in one or two lines, with any extras and the next train as proof, and wait for a yes:
+Then sum up, with the next train as proof, and wait for a yes:
 
-> King's Cross → Brixton, Victoria line southbound, in Station board colours, with your 6 minute walk taken off. The next train is due at 12:26. Shall I build it?
+> All set! Here's what I'll make:
+>
+> - **Trip:** King's Cross → Brixton, on the Victoria line
+> - **Colours:** Station board
+> - **Extras:** your 6 minute walk taken off
+>
+> I've checked the live times, and your next train is due at **12:26**.
+>
+> **Shall I build it?**
 
 ## Step 8: Build it
 
