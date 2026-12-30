@@ -6,7 +6,7 @@ The person has asked you to open this repo and follow these instructions. They w
 
 - Go through the steps in order. Ask one question at a time and wait for the answer.
 - Skip any question they have already answered. If they said "Bank, Central line, eastbound", go straight to the theme.
-- Use short, plain sentences. They may never have coded, so don't show code, station IDs or file names unless they ask.
+- Be warm and friendly, and use short, plain sentences. They may never have coded, so don't show code, station IDs or file names unless they ask.
 - Work quietly: look things up without describing each lookup. Never mention the checker, tests, code, files or saving, unless something goes wrong and they have to decide.
 - Aim for about 5 minutes in all. If they want no extras, there are only three questions.
 - Change only what this guide tells you to. Ask before doing anything else on their computer or account.
@@ -32,13 +32,13 @@ If they say yes, download it from nodejs.org into a temporary folder, check it a
 
 Say this, as it is, with the bullet points:
 
-> I'll make you an iPhone widget that shows the next trains from your station.
+> Hey! I'll make you an iPhone widget that shows train departures from a station of your choice!
 >
-> - **What it shows:** when each train goes, a live countdown, and delays or cancellations if TfL lists them
-> - **How to use it:** tap the refresh arrow just before you leave, so the times are up to date
+> - **What it shows:** each train's departure time, a live countdown to departure, and delays or cancellations if TfL lists them
+> - **How to use it:** tap the refresh arrow whenever you check it, so you're seeing the latest times
 > - **What you need:** iOS 26.4 or later, the newest Claude app and a paid Claude plan
 >
-> I'll ask a few quick questions, then build it.
+> I'll ask a few quick questions, then build it for you.
 
 If they ask why the tap matters: the iPhone only fetches new times by itself every 15 to 60 minutes.
 
