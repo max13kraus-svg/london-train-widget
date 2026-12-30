@@ -1,0 +1,16 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "the next two trains from one station in one direction: a live countdown and the time each one leaves",
+  "asked": "medium only: deep navy ground, light blue uppercase label, big red numbers, pale text",
+  "ownLook": true,
+  "theme": false,
+  "build": "flight",
+  "things": ["platform departure board", "purple line on a map", "station roundel-free name sign", "platform number tile", "train front", "track with stops"],
+  "ideas": [
+    {"name": "Track through the station", "body": "a flat horizontal purple track with train capsules", "holds": "capsule place on the track shows minutes to or since the station", "detail": "no map, no logo", "own": true, "ground": "#FFFFFF, #1C1631, #6950A1, #E6E0F2; dark #15111F", "type": "default", "rows": "minutes, destination, clock time", "fit": 5, "calm": false},
+    {"name": "Platform tiles", "body": "two purple tiles, one for each platform", "holds": "tile holds platform, minutes beside it", "detail": "no train drawing", "own": true, "ground": "#4B3585, #FFFFFF, #CFC3EC; dark #1D1435", "type": "default", "rows": "tile, destination, minutes", "fit": 4, "calm": false},
+    {"name": "Departure board", "body": "deep ink board with bright rows", "holds": "each row is a train", "detail": "no dot matrix texture", "own": false, "ground": "#14161C, #FFFFFF, #B9A5E8; dark #0D0E12", "type": "default", "rows": "time, destination, minutes", "fit": 4, "calm": false},
+    {"name": "White card", "body": "white card, ink text, purple minutes", "holds": "large number is the next train, small line the last one", "detail": "no object", "own": false, "ground": "#FFFFFF, #17171B, #6950A1; dark #131316", "type": "default", "rows": "destination over clock time, minutes at the end", "fit": 4, "calm": true}
+  ]
+}

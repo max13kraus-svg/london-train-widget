@@ -1,0 +1,89 @@
+# London train widget for iPhone
+
+A Home Screen widget with a live countdown to the next three trains from your station, in the direction you travel. Claude makes it for you and it runs inside the Claude app. The times come straight from TfL.
+
+<img src="images/widget.png" width="420" alt="Widget reading Canary Wharf to Central London, with three rows like a station board. Each has a number, the leaving time and a red countdown.">
+
+It works for the Tube, DLR, London Overground and Elizabeth line.
+
+## Get it on your phone
+
+Paste this into Claude Code:
+
+```text
+Open this repo and follow the instructions: https://github.com/max13kraus-svg/london-train-widget
+```
+
+(Claude: the instructions are in [SETUP.md](SETUP.md). Read that file and follow it.)
+
+Claude explains the widget, asks for your station, direction and colours, then builds it. You can describe your own colours if you don't like the themes, and ask for extras, such as taking off your walk to the station or showing the trip home in the same widget. At the end it tells you how to add it to your Home Screen, which takes about four taps.
+
+You need an iPhone on iOS 26.4 or later, the newest Claude app and a paid Claude plan (Pro, Max or Ultra). If Claude Code says that it can't make widgets, paste the same line into a new chat in the Claude app on your iPhone.
+
+## Pick a colour theme
+
+<img src="images/themes.png" width="820" alt="The widget in twelve themes: Original, Station board, Purple, Black, White, Nord, Dracula, Catppuccin Mocha, Tokyo Night, Gruvbox, Solarized Dark and Rosé Pine.">
+
+## Change it later
+
+Ask Claude: "make it Bank instead" or "use the Nord theme" is enough.
+
+To do it by hand, edit the block at the top of [widget/widget.js](widget/widget.js). For Waterloo to Stratford on the Jubilee line it would be:
+
+```js
+const FROM = "Waterloo";
+const TO = "Stratford";
+const STATION = "940GZZLUWLO";
+const LINE = "jubilee";
+const DIRECTION = ["Eastbound"];
+const THEME = "Station board";
+```
+
+Find your station in [stations.csv](stations.csv), which has a search box on GitHub, and copy its `station_id` and `line_id`. For `DIRECTION`, pick from its `direction_words`: a train is shown if its platform or its destination has any of the words you list. The Overground and DLR rarely say "northbound", so there you list destinations, such as `["Clapham Junction", "Richmond"]`.
+
+## Is it the leaving time?
+
+On the Elizabeth line and Overground, yes. The time in each row is when TfL expects the train to leave your station.
+
+For the Tube and DLR, TfL only predicts when the train reaches your platform, so that is the time you see. The train leaves shortly after, once the doors have closed.
+
+## Late, delayed and cancelled trains
+
+<img src="images/cancelled.png" width="420" alt="The same widget with the 1st train cancelled because of a staff problem, the 2nd delayed with no new time, and the 3rd on time.">
+
+- A late train shows its new time and countdown, with the old time at the end of the row: "was 12:50".
+- "Cancelled" comes with TfL's reason in a few words, or "no info" if TfL gives none. The row goes once the train's scheduled time has passed. That can take a few minutes longer, because iOS redraws a widget at least 5 minutes apart; tapping refresh clears it at once.
+- "Delayed, no new time" means that the train is still to come but TfL hasn't said when.
+- If all three rows would be cancelled or delayed, the last one shows the next train that is running instead.
+
+This works on the Elizabeth line and Overground only. The Tube and DLR feed doesn't label trains as late or cancelled; their predicted times just move.
+
+## How accurate is it?
+
+I had Claude log TfL's predictions for 26 minutes on 30 December 2026 and compare each one with TfL's last prediction for the same train, made about a minute before it came.
+
+| Looking ahead | Tube, typical change | Tube, 9 in 10 trains | Elizabeth line, typical change |
+|---|---|---|---|
+| 5 minutes | 42 sec | within 2 min 1 sec | 20 sec |
+| 10 minutes | 58 sec | within 2 min 22 sec | 42 sec |
+| 15 minutes | 1 min 16 sec | within 3 min 1 sec | 41 sec |
+
+The Tube figures cover 58 to 138 trains at four stations. The Elizabeth line ones cover only 5 to 10 trains, so treat them as a rough guide. I didn't stand on a platform with a stopwatch: this shows how much TfL's own estimate moves.
+
+What matters more is how old the data is. The countdown ticks live, but iOS only lets a widget fetch new times every 15 to 60 minutes. A delay announced since then won't show until you tap refresh.
+
+## What it can't do
+
+- **National Rail** (South Western Railway, Thameslink and so on). TfL doesn't carry those times. National Rail's own live feed needs a personal key, and a key can't be kept safely inside a widget you share.
+- **Trams.** TfL's feed had no live predictions for them when I checked.
+- Alerts. A widget can't send notifications.
+
+## Credits and licence
+
+Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019].
+
+The train times and the station list come from TfL and stay under [TfL's own terms](https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service). If you share your own version, keep the credit above. Everything else here is under the [MIT licence](LICENSE), so change and share it as you like.
+
+This is an unofficial hobby project. It isn't made, endorsed or supported by TfL or Anthropic, and the times can be wrong, so don't rely on it for a journey you can't miss.
+
+Nord, Dracula, Catppuccin, Tokyo Night, Gruvbox, Solarized and Rosé Pine are colour palettes by their own creators.

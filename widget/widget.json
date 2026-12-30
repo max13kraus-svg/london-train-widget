@@ -1,0 +1,36 @@
+{"harness": "1.1", 
+  "name": "London Train Countdown",
+  "prompt": "A countdown to the next two trains leaving one London station in one direction, with the time each one leaves. The station, line and direction are set at the top of widget.js",
+  "look": {
+    "level": 3,
+    "style": "Departure board",
+    "idea": "When the next train leaves my station",
+    "hero": "The countdown",
+    "archetype": "level",
+    "palette": "navy, light blue, red",
+    "type": "default, 20"
+  },
+  "hosts": [
+    "api.tfl.gov.uk"
+  ],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": "second"
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 5
+    },
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 5
+    }
+  ]
+}
