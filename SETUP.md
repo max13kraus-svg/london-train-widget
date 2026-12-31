@@ -124,12 +124,14 @@ Send the preview and the question about extras in the same message:
 >
 > If not, just say no.
 
-If they change a colour, show the preview again.
+If they change a colour, show the preview again. If they add something that changes how the widget looks, show all three sizes again with it, in their own colours and in the same style. For the swap button there are ready pictures (see below). For anything else, add it to the filled-in previews yourself.
 
 Ask only what you need for the extra they choose. How to build the common ones:
 
 - **Walking time.** Ask how many minutes it takes from their door to the platform. For trains that are running, count down to the leaving time minus the walk, and leave out the ones they can no longer reach. Do the same in every size and in `redrawTimes`. Keep the train's own time in the row and make the wording clear, such as "leave in", so that nobody mistakes it for the train's countdown. Cancelled and delayed trains keep their normal time and go when it has passed.
-- **The trip back.** This is built in. Ask for the other station, line and direction, as in steps 3 and 4, and what the title should say. If the other end is an area such as "Central London", ask which station they come home from. Then write the second trip into `TRIP_BACK`, in the same form as `TRIP`. That adds a swap button in the top right corner, and each tap swaps the trip and fetches new times. There is nothing else to build. To show how it looks, use [images/swap.png](images/swap.png).
+- **The trip back.** This is built in. Ask for the other station, line and direction, as in steps 3 and 4, and what the title should say. If the other end is an area such as "Central London", ask which station they come home from. Then write the second trip into `TRIP_BACK`, in the same form as `TRIP`. That adds a swap button in the top right corner, and each tap swaps the trip and fetches new times. There is nothing else to build.
+  - **Show it before you go on.** As soon as you know the second trip, show all three sizes again with the button, in their own colours. Fill in [images/preview-small-swap.svg](images/preview-small-swap.svg), [images/preview-medium-swap.svg](images/preview-medium-swap.svg) and [images/preview-large-swap.svg](images/preview-large-swap.svg) the same way as the first preview, with their first trip, and show them the same way: one after another, with no background, frame or labels. The station names must stop before the button, so make them smaller if they reach it. Never show `images/swap.png` or any other ready-made picture for this.
+  - Say with it: "Here's your widget with the swap button in the top right corner. Tap it to switch to **Farringdon → Canary Wharf**, and tap it again to switch back." Use the names of their second trip. Then ask if they'd like to add anything else.
   - If they want it to change by itself at a set time of day instead, that isn't built in. Choose the trip from `ctx.now` in London time, put the switch times into `redrawTimes`, and tell them that it can change up to 5 minutes late.
   - If they also want walking time, ask how long the walk is at the other end.
 - **Trains that stop short.** Sometimes a train that normally runs to Shenfield ends at Stratford instead. Ask where they get off, and work out which destinations go that far.
