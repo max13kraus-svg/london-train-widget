@@ -104,15 +104,25 @@ List the themes too, and ask which one they want. Say clearly that if they don't
 
 Each one has to be easy to read on the background: a contrast of at least 4.5 to 1, or 3 to 1 for `countdown` and `late`. If the background is light, give all five a `{ light, dark }` pair, as White does.
 
+Then always show them their colours on the widget before you ask about extras, as step 6 says. Never describe the colours only in words if you can show a picture.
+
 ## Step 6: Show a preview, then offer extras
 
 As soon as they have picked a theme or described their own colours, show them what their widget will look like in all three sizes, with their own station and colours.
 
-Fill in [images/preview-small.svg](images/preview-small.svg), [images/preview-medium.svg](images/preview-medium.svg) and [images/preview-large.svg](images/preview-large.svg), and change nothing else in them. Replace every `FROM_NAME`, `TO_NAME`, `LINE_NAME` (such as "Elizabeth line") and `TRAIN_DESTINATION` (where their trains end, such as "Paddington"), then every `BACKGROUND_COLOUR`, `TITLE_COLOUR`, `TEXT_COLOUR` and `COUNTDOWN_COLOUR` with the colours of their theme. For White, use the light ones. For the Tube and DLR, also change "On time" to a platform, such as "Platform 1", as the widget does. If a name is too long for its box, make its font size smaller until it fits.
+Fill in [images/preview-small.svg](images/preview-small.svg), [images/preview-medium.svg](images/preview-medium.svg) and [images/preview-large.svg](images/preview-large.svg), and change nothing else in them. Replace every `FROM_NAME`, `TO_NAME`, `LINE_NAME` (such as "Elizabeth line") and `TRAIN_DESTINATION` (where their trains end, such as "Paddington"), then every `BACKGROUND_COLOUR`, `TITLE_COLOUR`, `TEXT_COLOUR` and `COUNTDOWN_COLOUR` with the colours of their theme. For White, and for their own colours on a light background, use the light ones. For the Tube and DLR, also change "On time" to a platform, such as "Platform 1", as the widget does. If a name is too long for its box, make its font size smaller until it fits.
 
 Show them as three separate pictures, one after another: small, medium, then large. Don't join them into one picture, and add no background, frame or labels around them, so that only the widget shows. Put each one straight in the chat, with whichever tool you have for that (one that draws SVG or HTML in the chat, or one that sends a file). If you have none, show [images/themes.png](images/themes.png) again and name their theme, or describe their own colours in words.
 
-Send the preview and the question about extras in the same message:
+**If they described their own colours,** send the three pictures with only this, and wait for their answer. Don't mention extras yet:
+
+> Here's your widget in your own colours, in small, medium and large! The times are just examples.
+>
+> Are you happy with the colours, or would you like to change anything?
+
+If they change something, show all three pictures again and ask again. Once they're happy, ask about extras with the message below, without its first paragraph and without sending the pictures again.
+
+**If they picked a theme from the list,** send the preview and the question about extras in the same message:
 
 > Here's how your widget will look in small, medium and large! The times are just examples. If you'd like to change a colour, just say.
 >
